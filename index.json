@@ -108,5 +108,16 @@
     "contractVersion": 39,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
+  },
+  {
+    "id": "dash",
+    "displayName": "Dash",
+    "summary": "Design your own dashboards on the phone, try them on the motorcycle's screen and publish them to the community.",
+    "tagline": "The dashboard editor, on your phone.",
+    "image": "modules/dash/card.webp",
+    "accent": "#A58EE8",
+    "contractVersion": 53,
+    "owner": "vincenzobpt",
+    "repository": "MOTO-HUB-modules"
   }
 ]
