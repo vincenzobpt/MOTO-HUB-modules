@@ -42,6 +42,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Branch tip, not the triggering commit: a queued run must start from the previous run's index.
+          ref: ${{ github.ref_name }}
           # Published and updated dates come from each file's git history.
           fetch-depth: 0
       - uses: actions/setup-python@v5
