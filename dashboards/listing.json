@@ -588,5 +588,14 @@
   },
   "eduven97.midnight": {
     "kind": "engine"
+  },
+  "kantviator.368g-darkmod": {
+    "kind": "touring",
+    "tags": [
+      "zontes",
+      "368g",
+      "dark",
+      "obd"
+    ]
   }
 }
