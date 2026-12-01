@@ -851,6 +851,122 @@
       "previewSha256": "0afaf1cf48685620b6b404dbfffa3167487ae725a8602d08a49efed7cb9dbf01"
     },
     {
+      "id": "kantviator.368g-daylight",
+      "name": "368G DayLight",
+      "author": "KantViator",
+      "description": "Native 368G Daylight Dash with an OBD page.",
+      "version": "1",
+      "kind": "touring",
+      "tags": [
+        "zontes",
+        "368g",
+        "map",
+        "obd"
+      ],
+      "featured": false,
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.group",
+        "container.panel",
+        "decor.text",
+        "map.rider",
+        "signal.bar",
+        "signal.lamp",
+        "signal.text",
+        "signal.trend",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.rail",
+        "widget.battery"
+      ],
+      "path": "dashboards/files/kantviator.368g-daylight.mhd",
+      "sha256": "92f10da385a0d4d9f6fa43e1a89effb4dff0294e8131184edc452e701b8c2565",
+      "bytes": 69169,
+      "preview": "dashboards/previews/kantviator.368g-daylight.png",
+      "previewSha256": "5938184dca302ef46cfa076f580f5d1c701078b7559bb8aff42fe45740db9627"
+    },
+    {
       "id": "moto-hub-studio.map-widgets",
       "name": "3D POV & Widgets",
       "author": "moto-hub-studio",
