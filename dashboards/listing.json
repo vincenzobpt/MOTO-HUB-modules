@@ -606,5 +606,8 @@
       "map",
       "obd"
     ]
+  },
+  "aman.midnight": {
+    "kind": "ride"
   }
 }
