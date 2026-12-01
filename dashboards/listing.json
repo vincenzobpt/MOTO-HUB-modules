@@ -597,5 +597,14 @@
       "dark",
       "obd"
     ]
+  },
+  "kantviator.368g-daylight": {
+    "kind": "touring",
+    "tags": [
+      "zontes",
+      "368g",
+      "map",
+      "obd"
+    ]
   }
 }
