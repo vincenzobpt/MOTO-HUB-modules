@@ -735,6 +735,122 @@
       "previewSha256": "b48ebd9b65d7a03e9cd757ad560455ac43d1969951d2ea65a876492bae0ff1bb"
     },
     {
+      "id": "kantviator.368g-darkmod",
+      "name": "368G DarkMod",
+      "author": "KantViator",
+      "description": "Native 368G Dark Dash with an OBD page.",
+      "version": "1",
+      "kind": "touring",
+      "tags": [
+        "zontes",
+        "368g",
+        "dark",
+        "obd"
+      ],
+      "featured": false,
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.group",
+        "container.panel",
+        "decor.text",
+        "map.rider",
+        "signal.bar",
+        "signal.lamp",
+        "signal.text",
+        "signal.trend",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.rail",
+        "widget.battery"
+      ],
+      "path": "dashboards/files/kantviator.368g-darkmod.mhd",
+      "sha256": "7f1eb6f849c8afe18f5b39bd3b5a4ac80ee90f119aae8c6ff512a14ab609e53b",
+      "bytes": 70676,
+      "preview": "dashboards/previews/kantviator.368g-darkmod.png",
+      "previewSha256": "0afaf1cf48685620b6b404dbfffa3167487ae725a8602d08a49efed7cb9dbf01"
+    },
+    {
       "id": "moto-hub-studio.map-widgets",
       "name": "3D POV & Widgets",
       "author": "moto-hub-studio",
