@@ -3759,6 +3759,118 @@
       "previewSha256": "2cd6b69378cc8e46be9d1a7c16d0ee2c20f8575808eeec0e4d5629cee212799f"
     },
     {
+      "id": "aman.midnight",
+      "name": "Midnight - by Aman",
+      "author": "Aman",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": false,
+      "madeWith": "dash",
+      "elements": [
+        "container.drawer",
+        "container.panel",
+        "decor.text",
+        "map.rider",
+        "signal.arc",
+        "signal.bar",
+        "signal.sparkline",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.appGrid",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "touch.rail"
+      ],
+      "path": "dashboards/files/aman.midnight.mhd",
+      "sha256": "9d7fcc003ff876622a2433482abf73d67eef7a050b27aeaf72818c2353999703",
+      "bytes": 77852,
+      "preview": "dashboards/previews/aman.midnight.png",
+      "previewSha256": "147020122776b61a3d9ec2904b49444b4e281e84993e4923d79db9a825acab11"
+    },
+    {
       "id": "moto-hub-studio.portrait-mission-control",
       "name": "Mission Control",
       "author": "moto-hub-studio",
