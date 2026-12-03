@@ -855,17 +855,12 @@
       "name": "368G DayLight",
       "author": "KantViator",
       "description": "Native 368G Daylight Dash with an OBD page.",
-      "version": "1",
+      "version": "2",
       "kind": "touring",
-      "tags": [
-        "zontes",
-        "368g",
-        "map",
-        "obd"
-      ],
+      "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -940,7 +935,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.72"
+        "app": "0.1.82"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -958,13 +953,15 @@
         "touch.button",
         "touch.mediaCard",
         "touch.rail",
-        "widget.battery"
+        "widget.altitude",
+        "widget.battery",
+        "widget.sun_daylight"
       ],
       "path": "dashboards/files/kantviator.368g-daylight.mhd",
-      "sha256": "92f10da385a0d4d9f6fa43e1a89effb4dff0294e8131184edc452e701b8c2565",
-      "bytes": 69169,
+      "sha256": "75a64192d2ead7245e5f2e21ce3c9643c47838138c0145b38f3c0f1af7332bd1",
+      "bytes": 75144,
       "preview": "dashboards/previews/kantviator.368g-daylight.png",
-      "previewSha256": "5938184dca302ef46cfa076f580f5d1c701078b7559bb8aff42fe45740db9627"
+      "previewSha256": "7a3beb6ba23c670cc6fb491a0567b8d2040ef4f5d54c933827a379647c0dac55"
     },
     {
       "id": "moto-hub-studio.map-widgets",
