@@ -739,17 +739,12 @@
       "name": "368G DarkMod",
       "author": "KantViator",
       "description": "Native 368G Dark Dash with an OBD page.",
-      "version": "1",
+      "version": "2",
       "kind": "touring",
-      "tags": [
-        "zontes",
-        "368g",
-        "dark",
-        "obd"
-      ],
+      "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -824,7 +819,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.72"
+        "app": "0.1.82"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -842,13 +837,15 @@
         "touch.button",
         "touch.mediaCard",
         "touch.rail",
-        "widget.battery"
+        "widget.altitude",
+        "widget.battery",
+        "widget.sun_daylight"
       ],
       "path": "dashboards/files/kantviator.368g-darkmod.mhd",
-      "sha256": "7f1eb6f849c8afe18f5b39bd3b5a4ac80ee90f119aae8c6ff512a14ab609e53b",
-      "bytes": 70676,
+      "sha256": "cc36fc0fe72068bc05f4db94173af271949f1fcb8bb9d063c3e5102cba307026",
+      "bytes": 77422,
       "preview": "dashboards/previews/kantviator.368g-darkmod.png",
-      "previewSha256": "0afaf1cf48685620b6b404dbfffa3167487ae725a8602d08a49efed7cb9dbf01"
+      "previewSha256": "86dd5f87b61bcbce2f469d8905eea1354d2c141ce1eee6a066c024d70193592d"
     },
     {
       "id": "kantviator.368g-daylight",
