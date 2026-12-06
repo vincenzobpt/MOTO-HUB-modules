@@ -606,5 +606,8 @@
       "obd",
       "wide"
     ]
+  },
+  "notisz.midnight": {
+    "kind": "touring"
   }
 }
