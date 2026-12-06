@@ -609,5 +609,11 @@
   },
   "notisz.midnight": {
     "kind": "touring"
+  },
+  "vincenzo.mh-gui-adv": {
+    "kind": "touring",
+    "tags": [
+      "motohub-ui"
+    ]
   }
 }
