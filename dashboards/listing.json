@@ -611,9 +611,6 @@
     "kind": "touring"
   },
   "vincenzo.mh-gui-adv": {
-    "kind": "touring",
-    "tags": [
-      "motohub-ui"
-    ]
+    "kind": "touring"
   }
 }
