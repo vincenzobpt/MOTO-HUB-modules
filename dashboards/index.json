@@ -3761,6 +3761,127 @@
       "previewSha256": "868436179488aa4fecdcb575f22b790deffae1d0941bc2acca8b6b2470d34a01"
     },
     {
+      "id": "vincenzo.mh-gui-adv",
+      "name": "MH GUI - ADV",
+      "author": "Vincenzo",
+      "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
+      "version": "1",
+      "kind": "touring",
+      "tags": [
+        "motohub-ui"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.drawer",
+        "container.group",
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "map.app",
+        "map.camera",
+        "map.maplibre",
+        "scene.obd.classic",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.appGrid",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "touch.rail",
+        "widget.riderPanel",
+        "widget.trip_metrics"
+      ],
+      "path": "dashboards/files/vincenzo.mh-gui-adv.mhd",
+      "sha256": "2baaca86802c3ceb1e0794823fb728c8d586068f012d54f62126924ef5d36411",
+      "bytes": 139318,
+      "preview": "dashboards/previews/vincenzo.mh-gui-adv.png",
+      "previewSha256": "6e750d1b00b6496ff2693024fe787b40c8951bf5ad3f8049bd9f12c035795888"
+    },
+    {
       "id": "eduven97.midnight",
       "name": "Midnight",
       "author": "Eduven97",
