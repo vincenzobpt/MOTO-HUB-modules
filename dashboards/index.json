@@ -1043,6 +1043,120 @@
       "previewSha256": "ef32a95c59fd751fce1c04c4a030f8ed084372148f2ce08787341f8816a461e2"
     },
     {
+      "id": "vincenzo.703-shogun",
+      "name": "703 Shogun",
+      "author": "Vincenzo",
+      "description": "TEST dashboard for @shogun for the ZONTES 703F",
+      "version": "1",
+      "kind": "engine",
+      "tags": [
+        "zontes",
+        "703f",
+        "obd",
+        "wide"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.85"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "signal.gear",
+        "signal.lamp",
+        "signal.revStrip",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.lean_angle"
+      ],
+      "path": "dashboards/files/vincenzo.703-shogun.mhd",
+      "sha256": "6ccc25085d04511cef7d1a656ce33a3215171050b1cef8dda847d636b0e0700a",
+      "bytes": 45506,
+      "preview": "dashboards/previews/vincenzo.703-shogun.png",
+      "previewSha256": "49d495d1103b6be07641fe49d79b0c7a32c68586996f209e7b11e6e3e50fb83e"
+    },
+    {
       "id": "moto-hub-studio.aa-dial-drive",
       "name": "AA Dial & Drive",
       "author": "moto-hub-studio",
