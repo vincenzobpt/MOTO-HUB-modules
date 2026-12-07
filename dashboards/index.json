@@ -3765,12 +3765,12 @@
       "name": "MH GUI - ADV",
       "author": "Vincenzo",
       "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
-      "version": "1",
+      "version": "2",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -3845,7 +3845,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.72"
+        "app": "0.1.88"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -3874,8 +3874,8 @@
         "widget.trip_metrics"
       ],
       "path": "dashboards/files/vincenzo.mh-gui-adv.mhd",
-      "sha256": "4fc77ce3a7e5a673fbca6a2d20c37b32609d675781cde907735838b7db86a782",
-      "bytes": 139318,
+      "sha256": "a695a4f981fc5524ddbedd1b4d83c324a7910b3b16576247ab5866538c14afd8",
+      "bytes": 140835,
       "preview": "dashboards/previews/vincenzo.mh-gui-adv.png",
       "previewSha256": "6e750d1b00b6496ff2693024fe787b40c8951bf5ad3f8049bd9f12c035795888"
     },
