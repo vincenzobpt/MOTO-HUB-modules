@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto sur l'écran de la moto : cartes, musique et appels.",
+    "summary": "Affiche Android Auto sur l'écran de la moto."
+  },
+  "motohub-flyby": {
+    "tagline": "Vos sorties, survolées à nouveau : un film 3D de n'importe quelle sortie, avec une bande-son écrite pour elle.",
+    "summary": "Transforme une sortie, un itinéraire enregistré ou l'itinéraire NAV en film 3D."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Les sorties que vous n'avez pas encore faites : des Expériences choisies à travers l'Europe, simulées pour un film Flyby.",
+    "summary": "Planifie une sortie que vous n'avez pas encore faite et la simule pour un film Flyby."
+  },
+  "dashcam": {
+    "tagline": "Votre dashcam Wi-Fi dans l'application, et dans le panneau carte du Ride Dashboard.",
+    "summary": "Connecte une dashcam Wi-Fi ou une caméra IP : vue en direct, enregistrement, photos, réglages et fichiers de la carte."
+  },
+  "dawarich": {
+    "tagline": "Vos sorties sur votre propre serveur Dawarich, enregistrées pendant que vous roulez.",
+    "summary": "Enregistre vos sorties sur votre propre serveur Dawarich, ou lance l'application Dawarich avec la sortie."
+  },
+  "immich": {
+    "tagline": "Vos photos Immich sur la carte NAV, là où vous les avez prises.",
+    "summary": "Affiche sur la carte NAV les photos de votre propre serveur Immich."
+  },
+  "tomtom": {
+    "tagline": "Trafic en direct, lieux et limitations de vitesse sur votre carte NAV.",
+    "summary": "Trafic en direct, lieux, recherche et infos routières grâce à votre propre clé TomTom gratuite."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard sur votre 3D POV et votre carte NAV.",
+    "summary": "Votre propre token Mapbox pour les cartes 3D : Mapbox Standard avec relief, arbres, monuments et lumière."
+  },
+  "wt9011": {
+    "tagline": "Un capteur de mouvement sur la moto, par sur00t.",
+    "summary": "Angle d'inclinaison et forces G d'un WitMotion WT9011DCL monté sur la moto, enregistrés dans vos sorties à la place des capteurs du téléphone."
+  },
+  "paddock": {
+    "tagline": "Sorties en groupe avec vos amis, en open source.",
+    "summary": "Rouler ensemble, en privé : créez un salon avec un code QR, voyez vos amis en direct sur la carte NAV, discutez et appelez-les. Sans compte, chiffré de bout en bout et post-quantique."
+  },
+  "dash": {
+    "tagline": "L'éditeur de tableaux de bord, sur votre téléphone.",
+    "summary": "Concevez vos propres tableaux de bord sur le téléphone, essayez-les sur l'écran de la moto et publiez-les pour la communauté."
+  },
+  "motohub-ai": {
+    "tagline": "Une IA qui vit dans votre téléphone : pas de cloud, pas de compte.",
+    "summary": "Un modèle de langage qui tourne sur le téléphone lui-même. L'application lui confie commandes vocales, itinéraires et réponses, sans service d'IA, sans compte ni clé."
+  }
+}

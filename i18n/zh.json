@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "摩托车屏幕上的 Android Auto：地图、音乐和通话。",
+    "summary": "在摩托车屏幕上运行 Android Auto。"
+  },
+  "motohub-flyby": {
+    "tagline": "再次飞越你的骑行：任意一次骑行的 3D 影片，配上专为它创作的配乐。",
+    "summary": "将一次骑行、已保存的路线或 NAV 路线变成 3D 影片。"
+  },
+  "flyby-route-simulator": {
+    "tagline": "你还没骑过的路线：遍布欧洲的精选路线，模拟生成 Flyby 影片。",
+    "summary": "规划一段你还没骑过的路线，并模拟生成 Flyby 影片。"
+  },
+  "dashcam": {
+    "tagline": "你的 Wi-Fi 行车记录仪，在应用中，也在骑行仪表盘的地图面板上。",
+    "summary": "连接 Wi-Fi 行车记录仪或 IP 摄像头：实时画面、录像、照片、设置和存储卡文件。"
+  },
+  "dawarich": {
+    "tagline": "你的骑行记录在你自己的 Dawarich 服务器上，边骑边记录。",
+    "summary": "将你的骑行记录到你自己的 Dawarich 服务器，或在骑行时启动 Dawarich 应用。"
+  },
+  "immich": {
+    "tagline": "你的 Immich 照片显示在 NAV 地图上，就在拍摄的地方。",
+    "summary": "在 NAV 地图上显示你自己的 Immich 服务器中的照片。"
+  },
+  "tomtom": {
+    "tagline": "在你的 NAV 地图上查看实时路况、地点和限速。",
+    "summary": "使用你自己的免费 TomTom 密钥获取实时路况、地点、搜索和道路信息。"
+  },
+  "mapopt": {
+    "tagline": "在你的 3D POV 和 NAV 地图上使用 Mapbox Standard。",
+    "summary": "用于 3D 地图的你自己的 Mapbox 令牌：带地形、树木、地标和光照的 Mapbox Standard。"
+  },
+  "wt9011": {
+    "tagline": "装在摩托车上的运动传感器，由 sur00t 制作。",
+    "summary": "来自摩托车上 WitMotion WT9011DCL 的倾角和 G 力，代替手机传感器记录到你的行程中。"
+  },
+  "paddock": {
+    "tagline": "与朋友结伴骑行，开源。",
+    "summary": "私密结伴骑行：用二维码创建房间，在 NAV 地图上实时看到朋友，与他们聊天和通话。无需账号，端到端加密并具备后量子安全。"
+  },
+  "dash": {
+    "tagline": "仪表盘编辑器，就在你的手机上。",
+    "summary": "在手机上设计你自己的仪表盘，在摩托车屏幕上试用，然后发布到社区。"
+  },
+  "motohub-ai": {
+    "tagline": "住在你手机里的 AI：无需云端，无需账号。",
+    "summary": "一个直接在手机上运行的语言模型。应用通过它处理语音指令、路线和问答，无需 AI 服务、账号或密钥。"
+  }
+}

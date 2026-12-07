@@ -119,5 +119,16 @@
     "contractVersion": 53,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
+  },
+  {
+    "id": "motohub-ai",
+    "displayName": "MotoHub AI",
+    "summary": "A language model that runs on the phone itself. The app asks it for voice commands, routes and answers, with no AI service, account or key.",
+    "tagline": "An AI that lives in your phone: no cloud, no account.",
+    "image": "modules/motohub-ai/card.webp",
+    "accent": "#F06EAA",
+    "contractVersion": 54,
+    "owner": "vincenzobpt",
+    "repository": "MOTO-HUB-modules"
   }
 ]

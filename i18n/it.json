@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto sullo schermo della moto: mappe, musica e chiamate.",
+    "summary": "Avvia Android Auto sullo schermo della moto."
+  },
+  "motohub-flyby": {
+    "tagline": "I tuoi giri, rivissuti dall'alto: un film 3D di qualsiasi giro, con una colonna sonora scritta apposta.",
+    "summary": "Trasforma un giro, un percorso salvato o il percorso NAV in un film 3D."
+  },
+  "flyby-route-simulator": {
+    "tagline": "I giri che non hai ancora fatto: Esperienze selezionate in tutta Europa, simulate per un film Flyby.",
+    "summary": "Pianifica un giro che non hai ancora fatto e lo simula per un film Flyby."
+  },
+  "dashcam": {
+    "tagline": "La tua dashcam Wi-Fi nell'app e nel pannello mappa della Ride Dashboard.",
+    "summary": "Collega una dashcam Wi-Fi o una telecamera IP: visione dal vivo, registrazione, foto, impostazioni e file della scheda."
+  },
+  "dawarich": {
+    "tagline": "I tuoi giri sul tuo server Dawarich, registrati mentre guidi.",
+    "summary": "Registra i tuoi giri sul tuo server Dawarich, oppure avvia l'app Dawarich insieme al giro."
+  },
+  "immich": {
+    "tagline": "Le tue foto Immich sulla mappa NAV, proprio dove le hai scattate.",
+    "summary": "Mostra sulla mappa NAV le foto del tuo server Immich."
+  },
+  "tomtom": {
+    "tagline": "Traffico in tempo reale, luoghi e limiti di velocità sulla tua mappa NAV.",
+    "summary": "Traffico in tempo reale, luoghi, ricerca e info stradali dalla tua chiave TomTom gratuita."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard sul tuo 3D POV e sulla mappa NAV.",
+    "summary": "Il tuo token Mapbox per le mappe 3D: Mapbox Standard con rilievo, alberi, monumenti e luce."
+  },
+  "wt9011": {
+    "tagline": "Un sensore di movimento sulla moto, di sur00t.",
+    "summary": "Angolo di piega e forze G da un WitMotion WT9011DCL montato sulla moto, registrati nei tuoi viaggi al posto dei sensori del telefono."
+  },
+  "paddock": {
+    "tagline": "Giri in gruppo con i tuoi amici, open source.",
+    "summary": "Giri in gruppo, in privato: crea una stanza con un codice QR, vedi i tuoi amici dal vivo sulla mappa NAV, scrivi e chiamali. Nessun account, cifratura end-to-end e post-quantistica."
+  },
+  "dash": {
+    "tagline": "L'editor di cruscotti, sul tuo telefono.",
+    "summary": "Disegna i tuoi cruscotti sul telefono, provali sullo schermo della moto e pubblicali nella community."
+  },
+  "motohub-ai": {
+    "tagline": "Un'AI che vive nel tuo telefono: niente cloud, niente account.",
+    "summary": "Un modello linguistico che gira direttamente sul telefono. L'app gli chiede comandi vocali, percorsi e risposte, senza servizi di AI, account o chiavi."
+  }
+}

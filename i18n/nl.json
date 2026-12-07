@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto op het scherm van de motor: kaarten, muziek en gesprekken.",
+    "summary": "Draait Android Auto op het scherm van de motor."
+  },
+  "motohub-flyby": {
+    "tagline": "Je ritten, opnieuw overvlogen: een 3D-film van elke rit, met een soundtrack die ervoor geschreven is.",
+    "summary": "Maakt van een rit, een opgeslagen route of de NAV-route een 3D-film."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Ritten die je nog niet hebt gereden: geselecteerde Belevenissen door heel Europa, gesimuleerd voor een Flyby-film.",
+    "summary": "Plant een rit die je nog niet hebt gereden en simuleert die voor een Flyby-film."
+  },
+  "dashcam": {
+    "tagline": "Je wifi-dashcam in de app en in het kaartpaneel van het Ride Dashboard.",
+    "summary": "Verbindt een wifi-dashcam of een IP-camera: live beeld, opnemen, foto's, instellingen en bestanden op de kaart."
+  },
+  "dawarich": {
+    "tagline": "Je ritten op je eigen Dawarich-server, vastgelegd terwijl je rijdt.",
+    "summary": "Legt je ritten vast op je eigen Dawarich-server, of start de Dawarich-app met de rit."
+  },
+  "immich": {
+    "tagline": "Je Immich-foto's op de NAV-kaart, precies waar je ze hebt genomen.",
+    "summary": "Toont de foto's van je eigen Immich-server op de NAV-kaart."
+  },
+  "tomtom": {
+    "tagline": "Live verkeer, plaatsen en snelheidslimieten op je NAV-kaart.",
+    "summary": "Live verkeer, plaatsen, zoeken en weginfo met je eigen gratis TomTom-sleutel."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard op je 3D POV en NAV-kaart.",
+    "summary": "Je eigen Mapbox-token voor de 3D-kaarten: Mapbox Standard met terrein, bomen, bezienswaardigheden en licht."
+  },
+  "wt9011": {
+    "tagline": "Een bewegingssensor op de motor, door sur00t.",
+    "summary": "Hellingshoek en g-krachten van een WitMotion WT9011DCL op de motor, vastgelegd in je tochten in plaats van de sensoren van de telefoon."
+  },
+  "paddock": {
+    "tagline": "Groepsritten met je vrienden, open source.",
+    "summary": "Samen rijden, privé: maak een kamer met een QR-code, zie je vrienden live op de NAV-kaart, chat en bel ze. Geen account, end-to-end en post-quantum versleuteld."
+  },
+  "dash": {
+    "tagline": "De dashboard-editor, op je telefoon.",
+    "summary": "Ontwerp je eigen dashboards op de telefoon, probeer ze uit op het scherm van de motor en publiceer ze voor de community."
+  },
+  "motohub-ai": {
+    "tagline": "Een AI die in je telefoon woont: geen cloud, geen account.",
+    "summary": "Een taalmodel dat op de telefoon zelf draait. De app vraagt het om spraakopdrachten, routes en antwoorden, zonder AI-dienst, account of sleutel."
+  }
+}

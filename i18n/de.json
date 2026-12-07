@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto auf dem Motorradbildschirm: Karten, Musik und Anrufe.",
+    "summary": "Bringt Android Auto auf den Motorradbildschirm."
+  },
+  "motohub-flyby": {
+    "tagline": "Deine Touren, noch einmal überflogen: ein 3D-Film von jeder Tour, mit einem eigens dafür geschriebenen Soundtrack.",
+    "summary": "Macht aus einer Tour, einer gespeicherten Route oder der NAV-Route einen 3D-Film."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Touren, die du noch nicht gefahren bist: ausgewählte Erlebnisse quer durch Europa, simuliert für einen Flyby-Film.",
+    "summary": "Plant eine Tour, die du noch nicht gefahren bist, und simuliert sie für einen Flyby-Film."
+  },
+  "dashcam": {
+    "tagline": "Deine WLAN-Dashcam in der App und im Kartenpanel des Ride Dashboard.",
+    "summary": "Verbindet eine WLAN-Dashcam oder eine IP-Kamera: Live-Bild, Aufnahme, Fotos, Einstellungen und Dateien auf der Speicherkarte."
+  },
+  "dawarich": {
+    "tagline": "Deine Touren auf deinem eigenen Dawarich-Server, aufgezeichnet während der Fahrt.",
+    "summary": "Zeichnet deine Touren auf deinem eigenen Dawarich-Server auf oder startet mit der Fahrt die Dawarich-App."
+  },
+  "immich": {
+    "tagline": "Deine Immich-Fotos auf der NAV-Karte, genau dort, wo du sie aufgenommen hast.",
+    "summary": "Zeigt die Fotos deines eigenen Immich-Servers auf der NAV-Karte."
+  },
+  "tomtom": {
+    "tagline": "Live-Verkehr, Orte und Tempolimits auf deiner NAV-Karte.",
+    "summary": "Live-Verkehr, Orte, Suche und Straßeninfos mit deinem eigenen kostenlosen TomTom-Schlüssel."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard für deine 3D POV und deine NAV-Karte.",
+    "summary": "Dein eigenes Mapbox-Token für die 3D-Karten: Mapbox Standard mit Gelände, Bäumen, Wahrzeichen und Licht."
+  },
+  "wt9011": {
+    "tagline": "Ein Bewegungssensor am Motorrad, von sur00t.",
+    "summary": "Schräglage und G-Kräfte von einem WitMotion WT9011DCL am Motorrad, in deinen Touren statt der Telefonsensoren aufgezeichnet."
+  },
+  "paddock": {
+    "tagline": "Gruppenausfahrten mit deinen Freunden, Open Source.",
+    "summary": "Gemeinsam fahren, privat: Erstelle einen Raum mit einem QR-Code, sieh deine Freunde live auf der NAV-Karte, chatte und telefoniere mit ihnen. Kein Konto, Ende-zu-Ende- und Post-Quanten-verschlüsselt."
+  },
+  "dash": {
+    "tagline": "Der Dashboard-Editor auf deinem Telefon.",
+    "summary": "Gestalte deine eigenen Dashboards auf dem Telefon, probiere sie auf dem Motorradbildschirm aus und veröffentliche sie für die Community."
+  },
+  "motohub-ai": {
+    "tagline": "Eine KI, die in deinem Telefon lebt: keine Cloud, kein Konto.",
+    "summary": "Ein Sprachmodell, das direkt auf dem Telefon läuft. Die App fragt es nach Sprachbefehlen, Routen und Antworten, ohne KI-Dienst, Konto oder Schlüssel."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto no ecrã da mota: mapas, música e chamadas.",
+    "summary": "Executa o Android Auto no ecrã da mota."
+  },
+  "motohub-flyby": {
+    "tagline": "As suas voltas, sobrevoadas de novo: um filme 3D de qualquer volta, com uma banda sonora escrita para ela.",
+    "summary": "Transforma uma volta, uma rota guardada ou a rota NAV num filme 3D."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Voltas que ainda não fez: Experiências escolhidas por toda a Europa, simuladas para um filme Flyby.",
+    "summary": "Planeia uma volta que ainda não fez e simula-a para um filme Flyby."
+  },
+  "dashcam": {
+    "tagline": "A sua dashcam Wi-Fi na app e no painel do mapa do Ride Dashboard.",
+    "summary": "Liga uma dashcam Wi-Fi ou uma câmara IP: imagem em direto, gravação, fotografias, definições e ficheiros do cartão."
+  },
+  "dawarich": {
+    "tagline": "As suas voltas no seu próprio servidor Dawarich, gravadas enquanto conduz.",
+    "summary": "Grava as suas voltas no seu próprio servidor Dawarich, ou abre a app Dawarich com a volta."
+  },
+  "immich": {
+    "tagline": "As suas fotografias Immich no mapa NAV, exatamente onde as tirou.",
+    "summary": "Mostra no mapa NAV as fotografias do seu próprio servidor Immich."
+  },
+  "tomtom": {
+    "tagline": "Trânsito em tempo real, locais e limites de velocidade no seu mapa NAV.",
+    "summary": "Trânsito em tempo real, locais, pesquisa e informação rodoviária com a sua própria chave TomTom gratuita."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard no seu 3D POV e no mapa NAV.",
+    "summary": "O seu próprio token Mapbox para os mapas 3D: Mapbox Standard com relevo, árvores, monumentos e luz."
+  },
+  "wt9011": {
+    "tagline": "Um sensor de movimento na mota, por sur00t.",
+    "summary": "Ângulo de inclinação e forças G de um WitMotion WT9011DCL na mota, gravados nas suas voltas em vez dos sensores do telemóvel."
+  },
+  "paddock": {
+    "tagline": "Voltas em grupo com os seus amigos, em código aberto.",
+    "summary": "Andar juntos, em privado: crie uma sala com um código QR, veja os seus amigos em direto no mapa NAV, converse e ligue-lhes. Sem conta, com cifragem ponto a ponto e pós-quântica."
+  },
+  "dash": {
+    "tagline": "O editor de painéis, no seu telemóvel.",
+    "summary": "Desenhe os seus próprios painéis no telemóvel, experimente-os no ecrã da mota e publique-os na comunidade."
+  },
+  "motohub-ai": {
+    "tagline": "Uma IA que vive no seu telemóvel: sem nuvem, sem conta.",
+    "summary": "Um modelo de linguagem que corre no próprio telemóvel. A app pede-lhe comandos de voz, rotas e respostas, sem serviço de IA, conta ou chave."
+  }
+}

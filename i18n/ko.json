@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "바이크 화면의 Android Auto: 지도, 음악, 통화.",
+    "summary": "바이크 화면에서 Android Auto를 실행합니다."
+  },
+  "motohub-flyby": {
+    "tagline": "내 라이딩을 하늘에서 다시: 어떤 주행이든 3D 영상으로, 그 주행을 위해 만든 사운드트랙과 함께.",
+    "summary": "주행, 저장된 경로 또는 NAV 경로를 3D 영상으로 만듭니다."
+  },
+  "flyby-route-simulator": {
+    "tagline": "아직 달려 보지 않은 길: 유럽 곳곳의 엄선된 체험 코스를 Flyby 영상용으로 시뮬레이션합니다.",
+    "summary": "아직 달려 보지 않은 주행을 계획하고 Flyby 영상용으로 시뮬레이션합니다."
+  },
+  "dashcam": {
+    "tagline": "앱과 Ride Dashboard 지도 패널에서 보는 내 Wi-Fi 블랙박스.",
+    "summary": "Wi-Fi 블랙박스나 IP 카메라를 연결합니다: 실시간 보기, 녹화, 사진, 설정, 메모리 카드 파일."
+  },
+  "dawarich": {
+    "tagline": "달리는 동안 기록되어 내 Dawarich 서버에 저장되는 라이딩.",
+    "summary": "라이딩을 내 Dawarich 서버에 기록하거나, 주행과 함께 Dawarich 앱을 실행합니다."
+  },
+  "immich": {
+    "tagline": "내 Immich 사진을 NAV 지도에서, 찍은 바로 그 자리에.",
+    "summary": "내 Immich 서버의 사진을 NAV 지도에 표시합니다."
+  },
+  "tomtom": {
+    "tagline": "NAV 지도에 실시간 교통, 장소, 제한 속도.",
+    "summary": "내 무료 TomTom 키로 받는 실시간 교통, 장소, 검색, 도로 정보."
+  },
+  "mapopt": {
+    "tagline": "3D POV와 NAV 지도에 Mapbox Standard를.",
+    "summary": "3D 지도를 위한 내 Mapbox 토큰: 지형, 나무, 랜드마크, 조명이 있는 Mapbox Standard."
+  },
+  "wt9011": {
+    "tagline": "바이크에 다는 모션 센서, sur00t 제작.",
+    "summary": "바이크에 단 WitMotion WT9011DCL의 기울기 각도와 G-포스를 휴대폰 센서 대신 주행 기록에 저장합니다."
+  },
+  "paddock": {
+    "tagline": "친구들과 함께하는 그룹 라이딩, 오픈 소스.",
+    "summary": "함께, 프라이빗하게 달리세요: QR 코드로 방을 만들고, NAV 지도에서 친구들을 실시간으로 보며 채팅하고 통화하세요. 계정 불필요, 종단 간 암호화와 양자내성 암호화."
+  },
+  "dash": {
+    "tagline": "대시보드 편집기를 휴대폰에서.",
+    "summary": "휴대폰에서 나만의 대시보드를 디자인하고, 바이크 화면에서 시험해 본 뒤 커뮤니티에 게시하세요."
+  },
+  "motohub-ai": {
+    "tagline": "휴대폰 안에 사는 AI: 클라우드도, 계정도 필요 없습니다.",
+    "summary": "휴대폰 자체에서 실행되는 언어 모델입니다. 앱이 음성 명령, 경로, 답변을 이 모델에 요청하므로 AI 서비스도, 계정도, 키도 필요 없습니다."
+  }
+}

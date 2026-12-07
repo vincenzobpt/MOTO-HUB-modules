@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto na obrazovce motorky: mapy, hudba a hovory.",
+    "summary": "Spouští Android Auto na obrazovce motorky."
+  },
+  "motohub-flyby": {
+    "tagline": "Vaše jízdy znovu z ptačí perspektivy: 3D film z jakékoli jízdy, s hudbou složenou přímo pro ni.",
+    "summary": "Promění jízdu, uloženou trasu nebo trasu NAV v 3D film."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Jízdy, které jste ještě neabsolvovali: vybrané Zážitky napříč Evropou, simulované pro film Flyby.",
+    "summary": "Naplánuje jízdu, kterou jste ještě neabsolvovali, a nasimuluje ji pro film Flyby."
+  },
+  "dashcam": {
+    "tagline": "Vaše Wi-Fi palubní kamera v aplikaci i v panelu mapy Ride Dashboardu.",
+    "summary": "Připojí Wi-Fi palubní kameru nebo IP kameru: živý obraz, nahrávání, fotky, nastavení a soubory na kartě."
+  },
+  "dawarich": {
+    "tagline": "Vaše jízdy na vašem vlastním serveru Dawarich, zaznamenané během jízdy.",
+    "summary": "Zaznamenává vaše jízdy na váš vlastní server Dawarich, nebo s jízdou spustí aplikaci Dawarich."
+  },
+  "immich": {
+    "tagline": "Vaše fotky z Immich na mapě NAV, přesně tam, kde jste je pořídili.",
+    "summary": "Zobrazí na mapě NAV fotografie z vašeho vlastního serveru Immich."
+  },
+  "tomtom": {
+    "tagline": "Dopravní situace v reálném čase, místa a rychlostní limity na vaší mapě NAV.",
+    "summary": "Dopravní situace v reálném čase, místa, hledání a informace o silnicích z vašeho vlastního bezplatného klíče TomTom."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard ve vašem 3D POV a na mapě NAV.",
+    "summary": "Váš vlastní token Mapbox pro 3D mapy: Mapbox Standard s terénem, stromy, památkami a světlem."
+  },
+  "wt9011": {
+    "tagline": "Pohybový senzor na motorce, od sur00t.",
+    "summary": "Úhel náklonu a G-síly z WitMotion WT9011DCL na motorce, zaznamenané ve vašich jízdách místo senzorů telefonu."
+  },
+  "paddock": {
+    "tagline": "Skupinové jízdy s přáteli, open source.",
+    "summary": "Společné jízdy, soukromě: vytvořte místnost pomocí QR kódu, sledujte přátele živě na mapě NAV, pište si a volejte jim. Bez účtu, s koncovým a postkvantovým šifrováním."
+  },
+  "dash": {
+    "tagline": "Editor panelů ve vašem telefonu.",
+    "summary": "Navrhujte vlastní panely v telefonu, vyzkoušejte je na obrazovce motorky a zveřejněte je pro komunitu."
+  },
+  "motohub-ai": {
+    "tagline": "AI, která žije ve vašem telefonu: žádný cloud, žádný účet.",
+    "summary": "Jazykový model, který běží přímo v telefonu. Aplikace se ho ptá na hlasové příkazy, trasy a odpovědi, bez služby AI, účtu či klíče."
+  }
+}

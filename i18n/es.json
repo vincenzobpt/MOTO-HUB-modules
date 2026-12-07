@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto en la pantalla de la moto: mapas, música y llamadas.",
+    "summary": "Ejecuta Android Auto en la pantalla de la moto."
+  },
+  "motohub-flyby": {
+    "tagline": "Tus rutas, sobrevoladas de nuevo: una película 3D de cualquier ruta, con una banda sonora escrita para ella.",
+    "summary": "Convierte un viaje, una ruta guardada o la ruta NAV en una película 3D."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Rutas que aún no has hecho: Experiencias seleccionadas por toda Europa, simuladas para una película Flyby.",
+    "summary": "Planifica una ruta que aún no has hecho y la simula para una película Flyby."
+  },
+  "dashcam": {
+    "tagline": "Tu dashcam Wi-Fi en la app y en el panel del mapa del Ride Dashboard.",
+    "summary": "Conecta una dashcam Wi-Fi o una cámara IP: vista en directo, grabación, fotos, ajustes y archivos de la tarjeta."
+  },
+  "dawarich": {
+    "tagline": "Tus rutas en tu propio servidor Dawarich, grabadas mientras conduces.",
+    "summary": "Graba tus rutas en tu propio servidor Dawarich, o abre la app de Dawarich con la ruta."
+  },
+  "immich": {
+    "tagline": "Tus fotos de Immich en el mapa NAV, justo donde las hiciste.",
+    "summary": "Muestra en el mapa NAV las fotos de tu propio servidor Immich."
+  },
+  "tomtom": {
+    "tagline": "Tráfico en directo, lugares y límites de velocidad en tu mapa NAV.",
+    "summary": "Tráfico en directo, lugares, búsqueda e información vial con tu propia clave gratuita de TomTom."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard en tu 3D POV y en tu mapa NAV.",
+    "summary": "Tu propio token de Mapbox para los mapas 3D: Mapbox Standard con relieve, árboles, monumentos y luz."
+  },
+  "wt9011": {
+    "tagline": "Un sensor de movimiento en la moto, de sur00t.",
+    "summary": "Ángulo de inclinación y fuerzas G de un WitMotion WT9011DCL en la moto, grabados en tus viajes en lugar de los sensores del teléfono."
+  },
+  "paddock": {
+    "tagline": "Rutas en grupo con tus amigos, de código abierto.",
+    "summary": "Rutas en grupo, en privado: crea una sala con un código QR, ve a tus amigos en directo en el mapa NAV, chatea y llámalos. Sin cuenta, con cifrado de extremo a extremo y poscuántico."
+  },
+  "dash": {
+    "tagline": "El editor de paneles, en tu teléfono.",
+    "summary": "Diseña tus propios paneles en el teléfono, pruébalos en la pantalla de la moto y publícalos en la comunidad."
+  },
+  "motohub-ai": {
+    "tagline": "Una IA que vive en tu teléfono: sin nube, sin cuenta.",
+    "summary": "Un modelo de lenguaje que funciona en el propio teléfono. La app le pide comandos de voz, rutas y respuestas, sin servicio de IA, cuenta ni clave."
+  }
+}

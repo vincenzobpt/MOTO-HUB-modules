@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Motosiklet ekranında Android Auto: haritalar, müzik ve aramalar.",
+    "summary": "Android Auto'yu motosiklet ekranında çalıştırır."
+  },
+  "motohub-flyby": {
+    "tagline": "Sürüşleriniz yeniden, havadan: her sürüşün 3D filmi, ona özel yazılmış bir müzikle.",
+    "summary": "Bir sürüşü, kayıtlı bir rotayı veya NAV rotasını 3D filme dönüştürür."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Henüz yapmadığınız sürüşler: Avrupa'nın dört bir yanından seçilmiş Deneyimler, bir Flyby filmi için simüle edildi.",
+    "summary": "Henüz yapmadığınız bir sürüşü planlar ve bir Flyby filmi için simüle eder."
+  },
+  "dashcam": {
+    "tagline": "Wi-Fi araç kameranız uygulamada ve Ride Dashboard'un harita panelinde.",
+    "summary": "Bir Wi-Fi araç kamerasını veya IP kamerayı bağlar: canlı görüntü, kayıt, fotoğraflar, ayarlar ve hafıza kartı dosyaları."
+  },
+  "dawarich": {
+    "tagline": "Sürüşleriniz, sürerken kaydedilerek kendi Dawarich sunucunuzda.",
+    "summary": "Sürüşlerinizi kendi Dawarich sunucunuza kaydeder ya da sürüşle birlikte Dawarich uygulamasını başlatır."
+  },
+  "immich": {
+    "tagline": "Immich fotoğraflarınız NAV haritasında, tam çektiğiniz yerde.",
+    "summary": "Kendi Immich sunucunuzdaki fotoğrafları NAV haritasında gösterir."
+  },
+  "tomtom": {
+    "tagline": "NAV haritanızda canlı trafik, yerler ve hız sınırları.",
+    "summary": "Kendi ücretsiz TomTom anahtarınızla canlı trafik, yerler, arama ve yol bilgileri."
+  },
+  "mapopt": {
+    "tagline": "3D POV'unuzda ve NAV haritanızda Mapbox Standard.",
+    "summary": "3D haritalar için kendi Mapbox token'ınız: arazi, ağaçlar, simge yapılar ve ışıkla Mapbox Standard."
+  },
+  "wt9011": {
+    "tagline": "Motosiklette bir hareket sensörü, sur00t'tan.",
+    "summary": "Motosikletteki bir WitMotion WT9011DCL'den yatış açısı ve G kuvvetleri, telefonun sensörleri yerine yolculuklarınıza kaydedilir."
+  },
+  "paddock": {
+    "tagline": "Arkadaşlarınızla grup sürüşleri, açık kaynak.",
+    "summary": "Birlikte sürüş, gizli: QR koduyla bir oda oluşturun, arkadaşlarınızı NAV haritasında canlı görün, sohbet edin ve onları arayın. Hesap yok, uçtan uca ve kuantum sonrası şifreleme."
+  },
+  "dash": {
+    "tagline": "Gösterge paneli düzenleyicisi, telefonunuzda.",
+    "summary": "Kendi gösterge panellerinizi telefonda tasarlayın, motosiklet ekranında deneyin ve toplulukta yayımlayın."
+  },
+  "motohub-ai": {
+    "tagline": "Telefonunuzda yaşayan bir yapay zeka: bulut yok, hesap yok.",
+    "summary": "Doğrudan telefonda çalışan bir dil modeli. Uygulama sesli komutlar, rotalar ve yanıtlar için ona başvurur; yapay zeka hizmeti, hesap veya anahtar gerekmez."
+  }
+}

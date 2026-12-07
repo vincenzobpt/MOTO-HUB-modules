@@ -1,0 +1,50 @@
+{
+  "android-auto": {
+    "tagline": "Android Auto na ekranie motocykla: mapy, muzyka i połączenia.",
+    "summary": "Uruchamia Android Auto na ekranie motocykla."
+  },
+  "motohub-flyby": {
+    "tagline": "Twoje przejażdżki jeszcze raz, z lotu ptaka: film 3D z każdej trasy, ze ścieżką dźwiękową napisaną specjalnie dla niej.",
+    "summary": "Zamienia przejażdżkę, zapisaną trasę lub trasę NAV w film 3D."
+  },
+  "flyby-route-simulator": {
+    "tagline": "Trasy, których jeszcze nie przejechałeś: wybrane Wyprawy po całej Europie, zasymulowane do filmu Flyby.",
+    "summary": "Planuje trasę, której jeszcze nie przejechałeś, i symuluje ją do filmu Flyby."
+  },
+  "dashcam": {
+    "tagline": "Twój wideorejestrator Wi-Fi w aplikacji i w panelu mapy Ride Dashboard.",
+    "summary": "Łączy wideorejestrator Wi-Fi lub kamerę IP: podgląd na żywo, nagrywanie, zdjęcia, ustawienia i pliki z karty."
+  },
+  "dawarich": {
+    "tagline": "Twoje przejażdżki na twoim własnym serwerze Dawarich, zapisywane w trakcie jazdy.",
+    "summary": "Zapisuje twoje przejażdżki na twoim własnym serwerze Dawarich albo uruchamia aplikację Dawarich razem z jazdą."
+  },
+  "immich": {
+    "tagline": "Twoje zdjęcia z Immich na mapie NAV, dokładnie tam, gdzie je zrobiłeś.",
+    "summary": "Pokazuje na mapie NAV zdjęcia z twojego własnego serwera Immich."
+  },
+  "tomtom": {
+    "tagline": "Ruch na żywo, miejsca i ograniczenia prędkości na twojej mapie NAV.",
+    "summary": "Ruch na żywo, miejsca, wyszukiwanie i informacje o drogach z twojego własnego darmowego klucza TomTom."
+  },
+  "mapopt": {
+    "tagline": "Mapbox Standard w twoim 3D POV i na mapie NAV.",
+    "summary": "Twój własny token Mapbox do map 3D: Mapbox Standard z rzeźbą terenu, drzewami, obiektami charakterystycznymi i światłem."
+  },
+  "wt9011": {
+    "tagline": "Czujnik ruchu na motocyklu, od sur00t.",
+    "summary": "Kąt przechyłu i siły G z WitMotion WT9011DCL na motocyklu, zapisywane w twoich podróżach zamiast czujników telefonu."
+  },
+  "paddock": {
+    "tagline": "Wspólne przejażdżki z przyjaciółmi, open source.",
+    "summary": "Jeździjcie razem, prywatnie: utwórz pokój kodem QR, oglądaj przyjaciół na żywo na mapie NAV, pisz i dzwoń do nich. Bez konta, szyfrowanie end-to-end i postkwantowe."
+  },
+  "dash": {
+    "tagline": "Edytor pulpitów na twoim telefonie.",
+    "summary": "Projektuj własne pulpity na telefonie, testuj je na ekranie motocykla i publikuj dla społeczności."
+  },
+  "motohub-ai": {
+    "tagline": "AI, która mieszka w twoim telefonie: bez chmury, bez konta.",
+    "summary": "Model językowy działający na samym telefonie. Aplikacja prosi go o polecenia głosowe, trasy i odpowiedzi, bez usługi AI, konta ani klucza."
+  }
+}
