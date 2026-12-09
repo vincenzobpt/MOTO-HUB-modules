@@ -2783,6 +2783,116 @@
       "previewSha256": "ec1e893490e2db38914f0d41f91d58b65220397d7892d427719e47139eb51630"
     },
     {
+      "id": "itsevanshere.daytime-ride-w-paddock",
+      "name": "DayTime Ride w/Paddock",
+      "author": "itsEVANShere",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "800x608"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.85"
+      },
+      "usesObd": false,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "map.rider",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.lean_angle"
+      ],
+      "path": "dashboards/files/itsevanshere.daytime-ride-w-paddock.mhd",
+      "sha256": "3a63400cac0f7913a78704945f963b3135e3d5efe40ade86df9084e18ca36209",
+      "bytes": 64510,
+      "preview": "dashboards/previews/itsevanshere.daytime-ride-w-paddock.png",
+      "previewSha256": "04f82f0c862a0dbdeea3f2c52d8d1d4d06a684da20722ad1bda65a298c0f4e7b"
+    },
+    {
       "id": "vincenzo.dial-drive",
       "name": "Dial & Drive",
       "author": "Vincenzo",
