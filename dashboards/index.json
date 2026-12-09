@@ -6305,6 +6305,111 @@
       "previewSha256": "a519e21ffa00b55f1f96aba72606eecc201ef4ba9c8912f4cf19ac6010258425"
     },
     {
+      "id": "vincenzo.vintage",
+      "name": "Vintage",
+      "author": "Vincenzo",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.rider",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/vincenzo.vintage.mhd",
+      "sha256": "c19e5e66dd9ec2d98a6bfe44adc29d1415638a8980d80e40a617252290850e52",
+      "bytes": 102402,
+      "preview": "dashboards/previews/vincenzo.vintage.png",
+      "previewSha256": "3107503a91db6206e1cd13bd55d5b1e72580d93e26120e0393655e6378ae9825"
+    },
+    {
       "id": "moto-hub-studio.pov-windscreen",
       "name": "Windscreen",
       "author": "moto-hub-studio",
