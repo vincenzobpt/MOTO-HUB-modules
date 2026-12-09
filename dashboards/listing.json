@@ -615,5 +615,11 @@
   },
   "vincenzo.vintage": {
     "kind": "touring"
+  },
+  "itsevanshere.daytime-ride-w-paddock": {
+    "kind": "ride",
+    "tags": [
+      "800x608"
+    ]
   }
 }
