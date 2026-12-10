@@ -2091,6 +2091,118 @@
       "previewSha256": "4f43620421968327451781d9843417e99d1e5dfc257121a69947ad80d8457423"
     },
     {
+      "id": "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa",
+      "name": "BRF - SGA52 - LOADSA INFO - 26-12-10 1.7 SPEARMINT OCTA",
+      "author": "blackrockfox1",
+      "description": "Comprehensive",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation",
+        "widget.weather"
+      ],
+      "path": "dashboards/files/blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa.mhd",
+      "sha256": "e1d0913b1813c024b31b3b3973b66413c1081b76716ef99520f626fe67b3c472",
+      "bytes": 80599,
+      "preview": "dashboards/previews/blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa.png",
+      "previewSha256": "eb21b72abec2daf50da626b92a5ada2200e8240f97aca40e7a7718eb86a1b1bc"
+    },
+    {
       "id": "blackrockfox.brf-sga52-speedometer-old-school-v1-0",
       "name": "BRF - SGA52 - SPEEDOMETER - OLD SCHOOL v1.0",
       "author": "blackrockfox",
