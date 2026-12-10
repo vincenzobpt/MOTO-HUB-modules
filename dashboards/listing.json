@@ -621,5 +621,13 @@
     "tags": [
       "800x608"
     ]
+  },
+  "blackrockfox.brf-sga52-speedometer-old-school-v1-0": {
+    "kind": "minimal",
+    "tags": [
+      "1080-x-2400",
+      "20-9",
+      "6-5"
+    ]
   }
 }
