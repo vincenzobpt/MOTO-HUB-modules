@@ -2091,6 +2091,114 @@
       "previewSha256": "4f43620421968327451781d9843417e99d1e5dfc257121a69947ad80d8457423"
     },
     {
+      "id": "blackrockfox.brf-sga52-speedometer-old-school-v1-0",
+      "name": "BRF - SGA52 - SPEEDOMETER - OLD SCHOOL v1.0",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "minimal",
+      "tags": [
+        "1080-x-2400",
+        "20-9",
+        "6-5"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-sga52-speedometer-old-school-v1-0.mhd",
+      "sha256": "792116b2d466c744a735acd33d76099e13857aecd330ba054d5fc72b496b3c62",
+      "bytes": 181315,
+      "preview": "dashboards/previews/blackrockfox.brf-sga52-speedometer-old-school-v1-0.png",
+      "previewSha256": "23e6e211b54af6de951f28c75f9a23d5bd4ca3eeb23b07d3f908e57a2d7066dd"
+    },
+    {
       "id": "moto-hub-studio.pov-cinema",
       "name": "Cinema",
       "author": "moto-hub-studio",
