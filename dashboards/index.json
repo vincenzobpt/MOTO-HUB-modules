@@ -1157,6 +1157,121 @@
       "previewSha256": "49d495d1103b6be07641fe49d79b0c7a32c68586996f209e7b11e6e3e50fb83e"
     },
     {
+      "id": "blackrockfox.a52-samsung-galaxy-daylight-2026-1210-1-1-spearmint",
+      "name": "A52 Samsung Galaxy Daylight 2026.1210 - 1.1 SPEARMINT",
+      "author": "blackrockfox",
+      "description": "1080-2400 6-5 20-9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "day",
+        "gps"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.84"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.a52-samsung-galaxy-daylight-2026-1210-1-1-spearmint.mhd",
+      "sha256": "8016323708daa971566fc3a5ebec1922ea2878bc75812d1553e4a9e2132dc593",
+      "bytes": 60398,
+      "preview": "dashboards/previews/blackrockfox.a52-samsung-galaxy-daylight-2026-1210-1-1-spearmint.png",
+      "previewSha256": "aac7e101d46730b550f7f8a7a33eae28f913cafb48e8180d1df7385cd560148b"
+    },
+    {
       "id": "moto-hub-studio.aa-dial-drive",
       "name": "AA Dial & Drive",
       "author": "moto-hub-studio",
