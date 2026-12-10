@@ -632,5 +632,12 @@
   },
   "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa": {
     "kind": "touring"
+  },
+  "blackrockfox.a52-samsung-galaxy-daylight-2026-1210-1-1-spearmint": {
+    "kind": "ride",
+    "tags": [
+      "day",
+      "gps"
+    ]
   }
 }
