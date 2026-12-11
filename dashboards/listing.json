@@ -645,5 +645,16 @@
     "tags": [
       "speed-limit-speed-revs-g"
     ]
+  },
+  "blackrockfox1.1280-x-720-16-9-night-light-main-map-brf-261209-2": {
+    "kind": "touring",
+    "tags": [
+      "speed",
+      "gear",
+      "revs",
+      "tyres",
+      "odo",
+      "speed-limit"
+    ]
   }
 }
