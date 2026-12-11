@@ -639,5 +639,11 @@
       "day",
       "gps"
     ]
+  },
+  "blackrockfox.sga52-day-main-map-brf-261203-2-1-deep-sage-forest": {
+    "kind": "touring",
+    "tags": [
+      "speed-limit-speed-revs-g"
+    ]
   }
 }
