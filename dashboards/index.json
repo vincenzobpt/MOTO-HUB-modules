@@ -5890,6 +5890,121 @@
       "previewSha256": "0d5690669e5f8ea85a09fbe0865996d7c82d0ca7eb8e44f9e5811ba219316a2d"
     },
     {
+      "id": "blackrockfox.sga52-day-main-map-brf-261203-2-1-deep-sage-forest",
+      "name": "SGA52 DAY - MAIN MAP - BRF-261203 - 2.1 DEEP SAGE FOREST",
+      "author": "blackrockfox",
+      "description": "[SPEED LIMIT] [SPEED] [REVS] [GEAR] [RANGE] [TIME] [NAVI] [TRIP] [WEATHER] [BATTERY] [MAP]",
+      "version": "1",
+      "kind": "touring",
+      "tags": [
+        "speed-limit-speed-revs-g"
+      ],
+      "featured": false,
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.sga52-day-main-map-brf-261203-2-1-deep-sage-forest.mhd",
+      "sha256": "25605e6d7b0f7c87fc875b03db4a3833282b7c470789ccec550ba702be646fc3",
+      "bytes": 67314,
+      "preview": "dashboards/previews/blackrockfox.sga52-day-main-map-brf-261203-2-1-deep-sage-forest.png",
+      "previewSha256": "d7ef7e0cdfc9572d20571bb7dbe697f0fe7383f3a34e463921cd60645f9984ab"
+    },
+    {
       "id": "vincenzo.side-rail",
       "name": "Side Rail",
       "author": "Vincenzo",
