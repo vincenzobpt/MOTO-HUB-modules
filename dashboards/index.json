@@ -1157,6 +1157,126 @@
       "previewSha256": "49d495d1103b6be07641fe49d79b0c7a32c68586996f209e7b11e6e3e50fb83e"
     },
     {
+      "id": "blackrockfox1.1280-x-720-16-9-night-light-main-map-brf-261209-2",
+      "name": "[1280 x 720] [16:9] NIGHT LIGHT - MAIN MAP - BRF 261209 - 2.7 SLATEYMAN",
+      "author": "blackrockfox1",
+      "description": "1280-720 16-9",
+      "version": "1",
+      "kind": "touring",
+      "tags": [
+        "speed",
+        "gear",
+        "revs",
+        "tyres",
+        "odo",
+        "speed-limit"
+      ],
+      "featured": false,
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "map.rider",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox1.1280-x-720-16-9-night-light-main-map-brf-261209-2.mhd",
+      "sha256": "c60b3a05d4c37bfc76e9230e6764fc6153f2b12e042c508e79b9c0859c86c6f0",
+      "bytes": 83557,
+      "preview": "dashboards/previews/blackrockfox1.1280-x-720-16-9-night-light-main-map-brf-261209-2.png",
+      "previewSha256": "8deb483f63b5b31d465be3fb3c9305deb19bb221ce121658e7e93213bf2caaca"
+    },
+    {
       "id": "blackrockfox.a52-samsung-galaxy-daylight-2026-1210-1-1-spearmint",
       "name": "A52 Samsung Galaxy Daylight 2026.1210 - 1.1 SPEARMINT",
       "author": "blackrockfox",
