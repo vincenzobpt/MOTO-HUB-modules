@@ -659,5 +659,8 @@
   },
   "blackrockfox.brf-mandarini-dark": {
     "kind": "touring"
+  },
+  "blackrockfox.brf-bloody-hell": {
+    "kind": "ride"
   }
 }
