@@ -2326,6 +2326,229 @@
       "previewSha256": "4f43620421968327451781d9843417e99d1e5dfc257121a69947ad80d8457423"
     },
     {
+      "id": "blackrockfox.brf-bloody-hell",
+      "name": "BRF - BLOODY HELL",
+      "author": "blackrockfox",
+      "description": "2400 * 1080",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-bloody-hell.mhd",
+      "sha256": "9b454b8c9f9b600979ba83c958ed145e5727529c48a5dfad80f00f3d2dbe651d",
+      "bytes": 38738,
+      "preview": "dashboards/previews/blackrockfox.brf-bloody-hell.png",
+      "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
+    },
+    {
+      "id": "blackrockfox.brf-mandarini-dark",
+      "name": "BRF - MANDARINI DARK",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation",
+        "widget.weather"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-mandarini-dark.mhd",
+      "sha256": "468dc4d3fcc04863f48efbea0dfa7f915e008be843fcc0be12ce03871ee00746",
+      "bytes": 65630,
+      "preview": "dashboards/previews/blackrockfox.brf-mandarini-dark.png",
+      "previewSha256": "4aa9cd7bd0c106dd3917722b13180355610c263665e4aa09520dc81ae50a0335"
+    },
+    {
       "id": "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa",
       "name": "BRF - SGA52 - LOADSA INFO - 26-12-10 1.7 SPEARMINT OCTA",
       "author": "blackrockfox1",
