@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Una IA que vive en tu teléfono: sin nube, sin cuenta.",
     "summary": "Un modelo de lenguaje que funciona en el propio teléfono. La app le pide comandos de voz, rutas y respuestas, sin servicio de IA, cuenta ni clave."
+  },
+  "ridecam": {
+    "tagline": "Graba la ruta con la cámara del teléfono y tus cámaras de acción.",
+    "summary": "Graba la ruta con la cámara del teléfono, en clips con sonido, también con el teléfono bloqueado gracias a Shizuku. Conecta por Bluetooth cámaras de acción GoPro y DJI Osmo Action (en pruebas)."
   }
 }

@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Eine KI, die in deinem Telefon lebt: keine Cloud, kein Konto.",
     "summary": "Ein Sprachmodell, das direkt auf dem Telefon läuft. Die App fragt es nach Sprachbefehlen, Routen und Antworten, ohne KI-Dienst, Konto oder Schlüssel."
+  },
+  "ridecam": {
+    "tagline": "Nimm die Fahrt mit der Telefonkamera und deinen Actioncams auf.",
+    "summary": "Nimmt die Fahrt mit der Telefonkamera auf, in Clips mit Ton, mit Shizuku auch bei gesperrtem Telefon. Verbindet Actioncams von GoPro und DJI Osmo Action über Bluetooth (im Test)."
   }
 }

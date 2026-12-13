@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Telefonunuzda yaşayan bir yapay zeka: bulut yok, hesap yok.",
     "summary": "Doğrudan telefonda çalışan bir dil modeli. Uygulama sesli komutlar, rotalar ve yanıtlar için ona başvurur; yapay zeka hizmeti, hesap veya anahtar gerekmez."
+  },
+  "ridecam": {
+    "tagline": "Sürüşü telefon kamerasıyla ve aksiyon kameralarınızla kaydedin.",
+    "summary": "Sürüşü telefon kamerasıyla sesli klipler halinde kaydeder, Shizuku ile telefon kilitliyken de. GoPro ve DJI Osmo Action aksiyon kameralarını Bluetooth ile bağlar (test aşamasında)."
   }
 }

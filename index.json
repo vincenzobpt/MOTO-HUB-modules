@@ -130,5 +130,16 @@
     "contractVersion": 54,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
+  },
+  {
+    "id": "ridecam",
+    "displayName": "Ride Cam",
+    "summary": "Records the ride with the phone's camera, in clips with sound, also with the phone locked through Shizuku. Connects GoPro and DJI Osmo Action cameras over Bluetooth (in testing).",
+    "tagline": "Record the ride with the phone's camera and your action cameras.",
+    "image": "modules/ridecam/card.webp",
+    "accent": "#F5C542",
+    "contractVersion": 58,
+    "owner": "vincenzobpt",
+    "repository": "MOTO-HUB-modules"
   }
 ]

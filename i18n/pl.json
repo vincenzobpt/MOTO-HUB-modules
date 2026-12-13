@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "AI, która mieszka w twoim telefonie: bez chmury, bez konta.",
     "summary": "Model językowy działający na samym telefonie. Aplikacja prosi go o polecenia głosowe, trasy i odpowiedzi, bez usługi AI, konta ani klucza."
+  },
+  "ridecam": {
+    "tagline": "Nagrywaj jazdę kamerą telefonu i swoimi kamerami sportowymi.",
+    "summary": "Nagrywa jazdę kamerą telefonu, w klipach z dźwiękiem, z Shizuku także przy zablokowanym telefonie. Łączy przez Bluetooth kamery sportowe GoPro i DJI Osmo Action (w testach)."
   }
 }

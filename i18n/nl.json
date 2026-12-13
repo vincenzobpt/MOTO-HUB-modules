@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Een AI die in je telefoon woont: geen cloud, geen account.",
     "summary": "Een taalmodel dat op de telefoon zelf draait. De app vraagt het om spraakopdrachten, routes en antwoorden, zonder AI-dienst, account of sleutel."
+  },
+  "ridecam": {
+    "tagline": "Neem de rit op met de camera van de telefoon en je actiecamera's.",
+    "summary": "Neemt de rit op met de camera van de telefoon, in clips met geluid, met Shizuku ook als de telefoon vergrendeld is. Verbindt actiecamera's van GoPro en DJI Osmo Action via Bluetooth (in test)."
   }
 }

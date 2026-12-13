@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Un'AI che vive nel tuo telefono: niente cloud, niente account.",
     "summary": "Un modello linguistico che gira direttamente sul telefono. L'app gli chiede comandi vocali, percorsi e risposte, senza servizi di AI, account o chiavi."
+  },
+  "ridecam": {
+    "tagline": "Registra il giro con la camera del telefono e le tue action cam.",
+    "summary": "Registra il giro con la camera del telefono, a clip con l'audio, anche a telefono bloccato tramite Shizuku. Collega via Bluetooth le action cam GoPro e DJI Osmo Action (in prova)."
   }
 }

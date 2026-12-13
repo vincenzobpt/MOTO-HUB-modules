@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "AI, která žije ve vašem telefonu: žádný cloud, žádný účet.",
     "summary": "Jazykový model, který běží přímo v telefonu. Aplikace se ho ptá na hlasové příkazy, trasy a odpovědi, bez služby AI, účtu či klíče."
+  },
+  "ridecam": {
+    "tagline": "Nahrávejte jízdu kamerou telefonu a svými akčními kamerami.",
+    "summary": "Nahrává jízdu kamerou telefonu po klipech se zvukem, se Shizuku i při zamčeném telefonu. Přes Bluetooth připojí akční kamery GoPro a DJI Osmo Action (testuje se)."
   }
 }

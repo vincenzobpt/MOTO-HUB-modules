@@ -46,5 +46,9 @@
   "motohub-ai": {
     "tagline": "Uma IA que vive no seu telemóvel: sem nuvem, sem conta.",
     "summary": "Um modelo de linguagem que corre no próprio telemóvel. A app pede-lhe comandos de voz, rotas e respostas, sem serviço de IA, conta ou chave."
+  },
+  "ridecam": {
+    "tagline": "Grave a volta com a câmara do telemóvel e as suas câmaras de ação.",
+    "summary": "Grava a volta com a câmara do telemóvel, em clips com som, também com o telemóvel bloqueado graças ao Shizuku. Liga por Bluetooth câmaras de ação GoPro e DJI Osmo Action (em teste)."
   }
 }
