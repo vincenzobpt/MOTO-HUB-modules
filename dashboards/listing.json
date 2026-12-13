@@ -662,5 +662,8 @@
   },
   "blackrockfox.brf-bloody-hell": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-main-dials-info-cyanide": {
+    "kind": "ride"
   }
 }
