@@ -2437,6 +2437,119 @@
       "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
     },
     {
+      "id": "blackrockfox.brf-main-dials-info-cyanide",
+      "name": "BRF - MAIN DIALS INFO - CYANIDE",
+      "author": "blackrockfox",
+      "description": "2400 x 1080",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "widget.battery"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-main-dials-info-cyanide.mhd",
+      "sha256": "42fec69d89e04c454b4283f8883b4108b17196b572ddabec07e3a63f56c02e98",
+      "bytes": 62258,
+      "preview": "dashboards/previews/blackrockfox.brf-main-dials-info-cyanide.png",
+      "previewSha256": "8269deb9181b6723fcfe77c0d280fd73cc489197dbbf49df617704d7ca43b510"
+    },
+    {
       "id": "blackrockfox.brf-mandarini-dark",
       "name": "BRF - MANDARINI DARK",
       "author": "blackrockfox",
