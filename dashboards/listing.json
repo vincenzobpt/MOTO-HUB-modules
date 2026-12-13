@@ -656,5 +656,8 @@
       "odo",
       "speed-limit"
     ]
+  },
+  "blackrockfox.brf-mandarini-dark": {
+    "kind": "touring"
   }
 }
