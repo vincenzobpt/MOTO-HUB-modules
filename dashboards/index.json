@@ -739,12 +739,12 @@
       "name": "368G DarkMod",
       "author": "KantViator",
       "description": "Native 368G Dark Dash with an OBD page.",
-      "version": "4",
+      "version": "5",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -826,6 +826,7 @@
       "elements": [
         "container.group",
         "container.panel",
+        "decor.image",
         "decor.rect",
         "decor.text",
         "map.rider",
@@ -842,10 +843,10 @@
         "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-darkmod.mhd",
-      "sha256": "75133e90daab9dc41671a220c1856d98f3050ddc316926bf054eebd340aa9823",
-      "bytes": 92844,
+      "sha256": "b03defdbef698b0c07e310dc6677fbb7029c1c94e40479f4d96f84dcc0de6639",
+      "bytes": 134288,
       "preview": "dashboards/previews/kantviator.368g-darkmod.png",
-      "previewSha256": "4b3c7de53f99696853ec699504dd1cce2573a932e78fab79ee3fbe344a72b821"
+      "previewSha256": "63d64091e9f0f1f8a79c3038569894957c6eb517d59862c4939c9b0138cfd1f0"
     },
     {
       "id": "kantviator.368g-daylight",
