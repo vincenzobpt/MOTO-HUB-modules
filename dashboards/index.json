@@ -2882,6 +2882,112 @@
       "previewSha256": "23e6e211b54af6de951f28c75f9a23d5bd4ca3eeb23b07d3f908e57a2d7066dd"
     },
     {
+      "id": "blackrockfox.brf-speedometer-white",
+      "name": "BRF - SPEEDOMETER WHITE",
+      "author": "blackrockfox",
+      "description": "SPEEDOMETER - RPM - BATTERY",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.82"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-speedometer-white.mhd",
+      "sha256": "405f0e04274afd141a1a6322189bac602958044656905de2feaaa358b1a058fe",
+      "bytes": 36409,
+      "preview": "dashboards/previews/blackrockfox.brf-speedometer-white.png",
+      "previewSha256": "2e4be37ebda6e679522da10a2245e95a887b1bf0e24a004de5f0cb51b9cfd538"
+    },
+    {
       "id": "moto-hub-studio.pov-cinema",
       "name": "Cinema",
       "author": "moto-hub-studio",
