@@ -665,5 +665,8 @@
   },
   "blackrockfox.brf-main-dials-info-cyanide": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-speedometer-white": {
+    "kind": "ride"
   }
 }
