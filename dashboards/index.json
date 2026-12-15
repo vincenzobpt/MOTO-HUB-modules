@@ -2543,6 +2543,110 @@
       "previewSha256": "aaa43dd4de5c6c607358ac4cc4741d4c4fdef28946dcba1de050492fa9eb1058"
     },
     {
+      "id": "blackrockfox.brf-leather-tan-yo-hide",
+      "name": "BRF - LEATHER TAN YO HIDE",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-leather-tan-yo-hide.mhd",
+      "sha256": "0e29f5cc2a5fa03c3b5f373b4ea536da494d4f5c8b5129bde157d591d2209458",
+      "bytes": 303460,
+      "preview": "dashboards/previews/blackrockfox.brf-leather-tan-yo-hide.png",
+      "previewSha256": "aaa43dd4de5c6c607358ac4cc4741d4c4fdef28946dcba1de050492fa9eb1058"
+    },
+    {
       "id": "blackrockfox.brf-main-dials-info-cyanide",
       "name": "BRF - MAIN DIALS INFO - CYANIDE",
       "author": "blackrockfox",
