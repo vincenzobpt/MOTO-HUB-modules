@@ -6,7 +6,7 @@
     "tagline": "Android Auto on the motorcycle's screen: maps, music and calls.",
     "image": "modules/android-auto/card.webp",
     "accent": "#5BA8F0",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -17,7 +17,7 @@
     "tagline": "Your rides, flown again: a 3D film of any ride, with a soundtrack written for it.",
     "image": "modules/motohub-flyby/card.webp",
     "accent": "#FFB23F",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -28,7 +28,7 @@
     "tagline": "Rides you haven't done yet: curated Experiences across Europe, simulated for a Flyby film.",
     "accent": "#7FD17A",
     "image": "modules/flyby-route-simulator/card.webp",
-    "contractVersion": 22,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -39,7 +39,7 @@
     "tagline": "Your Wi-Fi dashcam in the app, and on the Dashboard's map panel.",
     "accent": "#E8665C",
     "image": "modules/dashcam/card.webp",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -50,7 +50,7 @@
     "tagline": "Your rides on your own Dawarich server, recorded while you ride.",
     "accent": "#4FB3BF",
     "image": "modules/dawarich/card.webp",
-    "contractVersion": 27,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -61,7 +61,7 @@
     "tagline": "Your Immich photos on the NAV map, right where you took them.",
     "accent": "#4250AF",
     "image": "modules/immich/card.webp",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -72,7 +72,7 @@
     "tagline": "Live traffic, places and speed limits on your NAV map.",
     "image": "modules/tomtom/card.webp",
     "accent": "#FF6B5B",
-    "contractVersion": 32,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -83,7 +83,7 @@
     "tagline": "Mapbox Standard on your 3D POV and NAV map.",
     "image": "modules/mapopt/card.webp",
     "accent": "#4264FB",
-    "contractVersion": 36,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
@@ -105,7 +105,7 @@
     "tagline": "Group rides with your friends, open source.",
     "image": "modules/paddock/card.webp",
     "accent": "#FF7A1A",
-    "contractVersion": 39,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },
