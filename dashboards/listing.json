@@ -668,5 +668,8 @@
   },
   "blackrockfox.brf-speedometer-white": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-leather-tan": {
+    "kind": "ride"
   }
 }
