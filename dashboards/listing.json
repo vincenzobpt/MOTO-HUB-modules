@@ -680,5 +680,8 @@
   },
   "blackrockfox.brf-spearmint-octa-loadsa-info": {
     "kind": "touring"
+  },
+  "blackrockfox.brf-carboncino": {
+    "kind": "ride"
   }
 }
