@@ -2439,6 +2439,232 @@
       "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
     },
     {
+      "id": "blackrockfox.brf-carboncino",
+      "name": "BRF - CARBONCINO",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-carboncino.mhd",
+      "sha256": "039802309f14c3cca289ef1c86901ff0e4bd4c947ad44ff3284c2d0bbe291597",
+      "bytes": 65729,
+      "preview": "dashboards/previews/blackrockfox.brf-carboncino.png",
+      "previewSha256": "cdb1b21abf4cad171872064a77c8a9bac67cf6b7f596e041e72375c0aa3e3cd4"
+    },
+    {
+      "id": "blackrockfox.brf-deep-sage-forest",
+      "name": "BRF - DEEP SAGE FOREST",
+      "author": "blackrockfox",
+      "description": "[SPEED LIMIT] [SPEED] [REVS] [GEAR] [RANGE] [TIME] [NAVI] [TRIP] [WEATHER] [BATTERY] [MAP]",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-11",
+      "updated": "2026-12-17",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-deep-sage-forest.mhd",
+      "sha256": "84a4cbc3b9a611dbc52e31e1a87b44457585a9be0cf686e72ad7b19933edd5bd",
+      "bytes": 67219,
+      "preview": "dashboards/previews/blackrockfox.brf-deep-sage-forest.png",
+      "previewSha256": "d7ef7e0cdfc9572d20571bb7dbe697f0fe7383f3a34e463921cd60645f9984ab"
+    },
+    {
       "id": "blackrockfox.brf-leather-tan",
       "name": "BRF - LEATHER TAN",
       "author": "blackrockfox",
