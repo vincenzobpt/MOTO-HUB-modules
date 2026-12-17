@@ -2552,6 +2552,118 @@
       "previewSha256": "cdb1b21abf4cad171872064a77c8a9bac67cf6b7f596e041e72375c0aa3e3cd4"
     },
     {
+      "id": "blackrockfox.brf-cream-dream",
+      "name": "BRF - CREAM DREAM",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation",
+        "widget.weather"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-cream-dream.mhd",
+      "sha256": "564d5a5e5e3292014aa9224dffa56039d36d7b7c54b6af054713813468148e6e",
+      "bytes": 66084,
+      "preview": "dashboards/previews/blackrockfox.brf-cream-dream.png",
+      "previewSha256": "2ff2e1f9fdb07499b3d2d7ae1ab1c9f50745d6dfa66a99740d174b291a5f8a79"
+    },
+    {
       "id": "blackrockfox.brf-deep-sage-forest",
       "name": "BRF - DEEP SAGE FOREST",
       "author": "blackrockfox",
@@ -3096,6 +3208,113 @@
       "bytes": 65630,
       "preview": "dashboards/previews/blackrockfox.brf-mandarini-dark.png",
       "previewSha256": "4aa9cd7bd0c106dd3917722b13180355610c263665e4aa09520dc81ae50a0335"
+    },
+    {
+      "id": "blackrockfox.brf-nautilus",
+      "name": "BRF - NAUTILUS",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.gear",
+        "signal.lamp",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-nautilus.mhd",
+      "sha256": "933c84bfe9acd0838467719162accd72f0613846965739e57f42737d7b8e9695",
+      "bytes": 399953,
+      "preview": "dashboards/previews/blackrockfox.brf-nautilus.png",
+      "previewSha256": "e249257a2e3dadf8c416f56647e37e19c861906c5c34d999f1d814bad9e3f059"
     },
     {
       "id": "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa",
