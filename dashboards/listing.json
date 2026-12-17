@@ -692,5 +692,8 @@
   },
   "blackrockfox.brf-nautilus": {
     "kind": "ride"
+  },
+  "bos-man.cun": {
+    "kind": "ride"
   }
 }
