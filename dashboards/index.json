@@ -3092,6 +3092,118 @@
       "previewSha256": "23e6e211b54af6de951f28c75f9a23d5bd4ca3eeb23b07d3f908e57a2d7066dd"
     },
     {
+      "id": "blackrockfox.brf-spearmint-octa-loadsa-info",
+      "name": "BRF - SPEARMINT OCTA - LOADSA INFO",
+      "author": "blackrockfox",
+      "description": "Comprehensive",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation",
+        "widget.weather"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-spearmint-octa-loadsa-info.mhd",
+      "sha256": "2b09093a295d0542f26294ef3ac76e70537f10109b8d7b470745a81f54ba8eb7",
+      "bytes": 64129,
+      "preview": "dashboards/previews/blackrockfox.brf-spearmint-octa-loadsa-info.png",
+      "previewSha256": "46340f81688ec00d79e7423b4aa645ffb98e87a32f46cec76fc1c5d42926ebfa"
+    },
+    {
       "id": "blackrockfox.brf-speedometer-black",
       "name": "BRF - SPEEDOMETER BLACK",
       "author": "blackrockfox",
