@@ -677,5 +677,8 @@
   },
   "blackrockfox.brf-leather-tan-yo-hide": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-spearmint-octa-loadsa-info": {
+    "kind": "touring"
   }
 }
