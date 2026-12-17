@@ -686,5 +686,8 @@
   },
   "blackrockfox.brf-deep-sage-forest": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-cream-dream": {
+    "kind": "touring"
   }
 }
