@@ -8474,6 +8474,115 @@
       "previewSha256": "04c8aaa6058e76c3ad2083e2330cfebd45d4b54ccca6fd7ae215ccb56e7c54d4"
     },
     {
+      "id": "bos-man.cun",
+      "name": "Yellow 3D Map Ride",
+      "author": "bos man",
+      "description": "Ride dashboard with a large 3D map and a yellow-on-black theme. Side cards show weather and temperature, clock, next turn with distance, phone battery, and speed with speed limit warning. Includes a full-screen music page with swipe controls. Day/night colours switch automatically.",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "engine": "pov3d",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": false,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.text",
+        "map.pov3d",
+        "nav.maneuverArrow",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery"
+      ],
+      "path": "dashboards/files/bos-man.cun.mhd",
+      "sha256": "19ab2e6ae2b81598e43cbdcb5c91136ec786f51da515104b6f5369569e9ef548",
+      "bytes": 32979,
+      "preview": "dashboards/previews/bos-man.cun.png",
+      "previewSha256": "7281571d2bac2a39cca155fdf1871e9363275dffc14185042789d3258665098b"
+    },
+    {
       "id": "kantviator.zontes-368g-dash",
       "name": "Zontes 368G Dash",
       "author": "KantViator",
