@@ -689,5 +689,8 @@
   },
   "blackrockfox.brf-cream-dream": {
     "kind": "touring"
+  },
+  "blackrockfox.brf-nautilus": {
+    "kind": "ride"
   }
 }
