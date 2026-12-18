@@ -2777,6 +2777,117 @@
       "previewSha256": "d7ef7e0cdfc9572d20571bb7dbe697f0fe7383f3a34e463921cd60645f9984ab"
     },
     {
+      "id": "blackrockfox.brf-green-lcd-space-invaders",
+      "name": "BRF - GREEN LCD - SPACE INVADERS",
+      "author": "blackrockfox",
+      "description": "[SPEED] [REVS] [GEAR] [RANGE] [TIME] [TRIP] [WEATHER] [BATTERY] [MAP] Inspired by Space Invaders Shoot em ups",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-green-lcd-space-invaders.mhd",
+      "sha256": "d5f6a2e56de70c97890c5ddfc1f2d0a6e7173755e6a4430f489d928212e3d50b",
+      "bytes": 67959,
+      "preview": "dashboards/previews/blackrockfox.brf-green-lcd-space-invaders.png",
+      "previewSha256": "f89810a15017d46a90156f5d861075853b0c8b97b9fac8af7164326f8cc585cb"
+    },
+    {
       "id": "blackrockfox.brf-leather-tan",
       "name": "BRF - LEATHER TAN",
       "author": "blackrockfox",
