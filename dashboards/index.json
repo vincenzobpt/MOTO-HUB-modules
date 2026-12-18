@@ -2439,6 +2439,119 @@
       "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
     },
     {
+      "id": "blackrockfox.brf-blue-lcd-meaco-zambezi",
+      "name": "BRF - BLUE LCD - MEACO ZAMBEZI",
+      "author": "blackrockfox",
+      "description": "[SPEED] [REVS] [GEAR] [RANGE] [TIME] [TRIP] [WEATHER] [BATTERY] [MAP]\nInspired by a Dehumidifier",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "bay6"
+      ],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-blue-lcd-meaco-zambezi.mhd",
+      "sha256": "23f3d245ce148a793439cde5241a0580492dcd2ffeffbd815d52c304e3210f7b",
+      "bytes": 60138,
+      "preview": "dashboards/previews/blackrockfox.brf-blue-lcd-meaco-zambezi.png",
+      "previewSha256": "62b6407cd9f6b70a6a6803ca50a671d819f27a2c406052cde0f28417df814580"
+    },
+    {
       "id": "blackrockfox.brf-carboncino",
       "name": "BRF - CARBONCINO",
       "author": "blackrockfox",
