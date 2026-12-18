@@ -695,5 +695,8 @@
   },
   "bos-man.cun": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-green-lcd-space-invaders": {
+    "kind": "ride"
   }
 }
