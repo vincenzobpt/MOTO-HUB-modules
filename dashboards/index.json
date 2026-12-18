@@ -4083,6 +4083,110 @@
       "previewSha256": "2e4be37ebda6e679522da10a2245e95a887b1bf0e24a004de5f0cb51b9cfd538"
     },
     {
+      "id": "blackrockfox.brf-white-pearl",
+      "name": "BRF - WHITE PEARL",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-white-pearl.mhd",
+      "sha256": "a3e051c58368135dc1f81e41cb1b0cc39eb36973e911abed0f67fdc4957bc9ef",
+      "bytes": 228002,
+      "preview": "dashboards/previews/blackrockfox.brf-white-pearl.png",
+      "previewSha256": "0d62cb28f71c5aee2db619f8bfba45cf48384c2755b022c2e8bac4fdb90eb707"
+    },
+    {
       "id": "moto-hub-studio.pov-cinema",
       "name": "Cinema",
       "author": "moto-hub-studio",
