@@ -2443,11 +2443,9 @@
       "name": "BRF - BLUE LCD - MEACO ZAMBEZI",
       "author": "blackrockfox",
       "description": "[SPEED] [REVS] [GEAR] [RANGE] [TIME] [TRIP] [WEATHER] [BATTERY] [MAP]\nInspired by a Dehumidifier",
-      "version": "1",
+      "version": "2",
       "kind": "ride",
-      "tags": [
-        "bay6"
-      ],
+      "tags": [],
       "featured": false,
       "published": "2026-12-18",
       "updated": "2026-12-18",
@@ -2546,10 +2544,10 @@
         "touch.mediaCard"
       ],
       "path": "dashboards/files/blackrockfox.brf-blue-lcd-meaco-zambezi.mhd",
-      "sha256": "23f3d245ce148a793439cde5241a0580492dcd2ffeffbd815d52c304e3210f7b",
-      "bytes": 60138,
+      "sha256": "29652ea72cd7a8e8f05b32a702da29dff3945f677dc99030cf056fa482783c50",
+      "bytes": 59933,
       "preview": "dashboards/previews/blackrockfox.brf-blue-lcd-meaco-zambezi.png",
-      "previewSha256": "62b6407cd9f6b70a6a6803ca50a671d819f27a2c406052cde0f28417df814580"
+      "previewSha256": "878755f0368b56c0c020a6815a5cf46d4305e58389edbbdd323107b9a4f5c5f4"
     },
     {
       "id": "blackrockfox.brf-carboncino",
@@ -5865,12 +5863,12 @@
       "name": "MH GUI - ADV",
       "author": "Vincenzo",
       "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
-      "version": "2",
+      "version": "3",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-18",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -5945,7 +5943,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.88"
+        "app": "0.1.87"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -5974,10 +5972,10 @@
         "widget.trip_metrics"
       ],
       "path": "dashboards/files/vincenzo.mh-gui-adv.mhd",
-      "sha256": "a695a4f981fc5524ddbedd1b4d83c324a7910b3b16576247ab5866538c14afd8",
-      "bytes": 140835,
+      "sha256": "d523f4f9223d5644aec6b353c6141b6ed279f2b4551f17f9f1ff77b673f49af0",
+      "bytes": 142003,
       "preview": "dashboards/previews/vincenzo.mh-gui-adv.png",
-      "previewSha256": "6e750d1b00b6496ff2693024fe787b40c8951bf5ad3f8049bd9f12c035795888"
+      "previewSha256": "e31d3b1199d45bdf816cdc163caf1dbc593cc000987206c51a73c310fe200c28"
     },
     {
       "id": "eduven97.midnight",
