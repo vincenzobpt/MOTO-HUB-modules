@@ -700,9 +700,6 @@
     "kind": "ride"
   },
   "blackrockfox.brf-blue-lcd-meaco-zambezi": {
-    "kind": "ride",
-    "tags": [
-      "bay6"
-    ]
+    "kind": "ride"
   }
 }
