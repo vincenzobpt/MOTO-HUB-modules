@@ -698,5 +698,11 @@
   },
   "blackrockfox.brf-green-lcd-space-invaders": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-blue-lcd-meaco-zambezi": {
+    "kind": "ride",
+    "tags": [
+      "bay6"
+    ]
   }
 }
