@@ -429,7 +429,8 @@
       "apps",
       "map-app",
       "android-auto-style"
-    ]
+    ],
+    "featured": true
   },
   "moto-hub-studio.trail-deck": {
     "kind": "touring",
