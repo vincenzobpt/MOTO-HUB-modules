@@ -443,8 +443,7 @@
     ]
   },
   "vincenzo.mh-gui-classic": {
-    "kind": "ride",
-    "featured": true
+    "kind": "ride"
   },
   "vincenzo.comic": {
     "kind": "ride",
