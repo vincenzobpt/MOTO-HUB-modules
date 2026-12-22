@@ -612,7 +612,8 @@
     "kind": "touring"
   },
   "vincenzo.mh-gui-adv": {
-    "kind": "touring"
+    "kind": "touring",
+    "featured": true
   },
   "vincenzo.vintage": {
     "kind": "touring"
