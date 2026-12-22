@@ -556,125 +556,6 @@
       "previewSha256": "e31d3b1199d45bdf816cdc163caf1dbc593cc000987206c51a73c310fe200c28"
     },
     {
-      "id": "vincenzo.mh-gui-classic",
-      "name": "MH GUI - Classic",
-      "author": "Vincenzo",
-      "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
-      "version": "2",
-      "kind": "ride",
-      "tags": [],
-      "featured": true,
-      "published": "2026-11-20",
-      "updated": "2026-11-24",
-      "engine": "pov3d",
-      "canvas": {
-        "width": 1280,
-        "height": 720
-      },
-      "layouts": [
-        {
-          "width": 1280,
-          "height": 720,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 1200,
-          "height": 720,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 800,
-          "height": 384,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 1024,
-          "height": 768,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 1920,
-          "height": 720,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 1080,
-          "height": 1920,
-          "orientation": "portrait",
-          "when": "portrait"
-        },
-        {
-          "width": 1280,
-          "height": 800,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 1024,
-          "height": 600,
-          "orientation": "landscape",
-          "when": "landscape"
-        },
-        {
-          "width": 768,
-          "height": 1024,
-          "orientation": "portrait",
-          "when": "portrait"
-        },
-        {
-          "width": 1200,
-          "height": 1920,
-          "orientation": "portrait",
-          "when": "portrait"
-        }
-      ],
-      "orientations": [
-        "landscape",
-        "portrait"
-      ],
-      "requires": {
-        "obd": false,
-        "module": null,
-        "app": "0.1.72"
-      },
-      "usesObd": true,
-      "madeWith": "dash",
-      "elements": [
-        "container.drawer",
-        "container.group",
-        "container.panel",
-        "decor.clock",
-        "decor.ellipse",
-        "decor.image",
-        "decor.rect",
-        "decor.text",
-        "map.app",
-        "map.camera",
-        "map.pov3d",
-        "scene.obd.classic",
-        "signal.sparkline",
-        "signal.text",
-        "signal.value",
-        "signal.weatherIcon",
-        "touch.appGrid",
-        "touch.button",
-        "touch.mediaCard",
-        "touch.quickSettings",
-        "touch.rail",
-        "widget.riderPanel"
-      ],
-      "path": "dashboards/files/vincenzo.mh-gui-classic.mhd",
-      "sha256": "6082e2168c1fb53c822792aee5adacb9b3f090202937de64a9898a9ef94d8adc",
-      "bytes": 138991,
-      "preview": "dashboards/previews/vincenzo.mh-gui-classic.png",
-      "previewSha256": "5b57df481e9de5f80f7674e9ed1238972b77260d8a6222ff510722534c8b7e47"
-    },
-    {
       "id": "moto-hub-studio.player-one",
       "name": "Player One",
       "author": "moto-hub-studio",
@@ -6080,6 +5961,125 @@
       "bytes": 31680,
       "preview": "dashboards/previews/moto-hub-studio.pov-jet-hud.png",
       "previewSha256": "868436179488aa4fecdcb575f22b790deffae1d0941bc2acca8b6b2470d34a01"
+    },
+    {
+      "id": "vincenzo.mh-gui-classic",
+      "name": "MH GUI - Classic",
+      "author": "Vincenzo",
+      "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
+      "version": "2",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-11-20",
+      "updated": "2026-11-24",
+      "engine": "pov3d",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.drawer",
+        "container.group",
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "map.app",
+        "map.camera",
+        "map.pov3d",
+        "scene.obd.classic",
+        "signal.sparkline",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.appGrid",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "touch.rail",
+        "widget.riderPanel"
+      ],
+      "path": "dashboards/files/vincenzo.mh-gui-classic.mhd",
+      "sha256": "6082e2168c1fb53c822792aee5adacb9b3f090202937de64a9898a9ef94d8adc",
+      "bytes": 138991,
+      "preview": "dashboards/previews/vincenzo.mh-gui-classic.png",
+      "previewSha256": "5b57df481e9de5f80f7674e9ed1238972b77260d8a6222ff510722534c8b7e47"
     },
     {
       "id": "eduven97.midnight",
