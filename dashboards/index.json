@@ -3621,6 +3621,118 @@
       "previewSha256": "4aa9cd7bd0c106dd3917722b13180355610c263665e4aa09520dc81ae50a0335"
     },
     {
+      "id": "blackrockfox.brf-mint-strip-tease",
+      "name": "BRF - MINT STRIP TEASE",
+      "author": "blackrockfox",
+      "description": "Strip Rev Dark",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.revStrip",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-mint-strip-tease.mhd",
+      "sha256": "3d56edcebb1a69a4177cb5e81513787c6da6ea258058a41fe17572ff648e5be4",
+      "bytes": 42062,
+      "preview": "dashboards/previews/blackrockfox.brf-mint-strip-tease.png",
+      "previewSha256": "db4b98a7974976e699f63004d102276fc6635ae04f9667f64c040393fe28bdf7"
+    },
+    {
       "id": "blackrockfox.brf-nautilus",
       "name": "BRF - NAUTILUS",
       "author": "blackrockfox",
