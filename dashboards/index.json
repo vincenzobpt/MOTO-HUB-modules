@@ -1043,12 +1043,12 @@
       "name": "368G DayLight",
       "author": "KantViator",
       "description": "Native 368G Daylight Dash with an OBD page.",
-      "version": "5",
+      "version": "6",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-15",
+      "updated": "2026-12-24",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -1123,7 +1123,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.87"
+        "app": "0.1.94"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -1137,6 +1137,7 @@
         "signal.bar",
         "signal.lamp",
         "signal.text",
+        "signal.trend",
         "signal.value",
         "signal.weatherIcon",
         "touch.button",
@@ -1147,10 +1148,10 @@
         "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-daylight.mhd",
-      "sha256": "3442532938cff17b21275745fbbc1153bf0633aa7bb030ca198defe544070ded",
-      "bytes": 129758,
+      "sha256": "01f4fb9239e557970c5cf7d8836e1e67bb2f6b63c2a1ada1de2e37f5523f56dc",
+      "bytes": 131632,
       "preview": "dashboards/previews/kantviator.368g-daylight.png",
-      "previewSha256": "f2b0ba68f0e5cee17f17ae1d57d26cad8b6de3053095f69e23e29a58ebc6a20e"
+      "previewSha256": "7122ed1f8878a9ac2f949f13dacad6244183bcc88d2415488e99c63c105c80d2"
     },
     {
       "id": "moto-hub-studio.map-widgets",
