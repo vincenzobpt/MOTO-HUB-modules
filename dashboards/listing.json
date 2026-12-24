@@ -708,5 +708,8 @@
   },
   "blackrockfox.brf-mint-strip-tease": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-carbon-lite": {
+    "kind": "ride"
   }
 }
