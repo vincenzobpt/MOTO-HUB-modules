@@ -4059,6 +4059,116 @@
       "previewSha256": "e249257a2e3dadf8c416f56647e37e19c861906c5c34d999f1d814bad9e3f059"
     },
     {
+      "id": "blackrockfox.brf-seagull-lite-bay6",
+      "name": "BRF - SEAGULL LITE BAY6",
+      "author": "blackrockfox",
+      "description": "Down by the seaside was where the Seagull stole my ice cream",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "time-trip-speed-revs-gea"
+      ],
+      "featured": false,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.94"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-seagull-lite-bay6.mhd",
+      "sha256": "779d9c68b8060f8e3e7d481c43a420584966a1c8fb6f7c77005631f3dbd83f47",
+      "bytes": 41414,
+      "preview": "dashboards/previews/blackrockfox.brf-seagull-lite-bay6.png",
+      "previewSha256": "5998434b139c6f111717c1833929f81477212f1638dd417ea3474c92463442a7"
+    },
+    {
       "id": "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa",
       "name": "BRF - SGA52 - LOADSA INFO - 26-12-10 1.7 SPEARMINT OCTA",
       "author": "blackrockfox1",
