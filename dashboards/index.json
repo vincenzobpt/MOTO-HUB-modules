@@ -2739,6 +2739,115 @@
       "previewSha256": "878755f0368b56c0c020a6815a5cf46d4305e58389edbbdd323107b9a4f5c5f4"
     },
     {
+      "id": "blackrockfox.brf-carbon-lite",
+      "name": "BRF - CARBON LITE",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.94"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-carbon-lite.mhd",
+      "sha256": "e8f496460d91536a359028708292f05c8dd94cad0d4188b18bd6dd3545e02b97",
+      "bytes": 390850,
+      "preview": "dashboards/previews/blackrockfox.brf-carbon-lite.png",
+      "previewSha256": "67258a03dc0d7b42e0408fd0271b42623d4a05da3caa677d841b648ff574f642"
+    },
+    {
       "id": "blackrockfox.brf-carboncino",
       "name": "BRF - CARBONCINO",
       "author": "blackrockfox",
@@ -3186,6 +3295,116 @@
       "bytes": 67959,
       "preview": "dashboards/previews/blackrockfox.brf-green-lcd-space-invaders.png",
       "previewSha256": "f89810a15017d46a90156f5d861075853b0c8b97b9fac8af7164326f8cc585cb"
+    },
+    {
+      "id": "blackrockfox.brf-hoverfly-lite-bay6",
+      "name": "BRF - HOVERFLY LITE BAY6",
+      "author": "blackrockfox",
+      "description": "The Hoverfly came to land on my hand",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "time-trip-speed-revs-gea"
+      ],
+      "featured": false,
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.94"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-hoverfly-lite-bay6.mhd",
+      "sha256": "8f25a1288b6693b24315bef54243f76e2befd34fbfc819b31687e2c628d9ec1d",
+      "bytes": 38996,
+      "preview": "dashboards/previews/blackrockfox.brf-hoverfly-lite-bay6.png",
+      "previewSha256": "363912b2c48fbc4b6c3e9bf1ec849987d29966f6d7630e10221992d3d249639f"
     },
     {
       "id": "blackrockfox.brf-leather-tan",
