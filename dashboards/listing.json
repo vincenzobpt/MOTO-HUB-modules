@@ -717,5 +717,11 @@
     "tags": [
       "time-trip-speed-revs-gea"
     ]
+  },
+  "blackrockfox.brf-seagull-lite-bay6": {
+    "kind": "ride",
+    "tags": [
+      "time-trip-speed-revs-gea"
+    ]
   }
 }
