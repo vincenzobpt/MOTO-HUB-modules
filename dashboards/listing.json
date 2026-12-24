@@ -711,5 +711,11 @@
   },
   "blackrockfox.brf-carbon-lite": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-hoverfly-lite-bay6": {
+    "kind": "ride",
+    "tags": [
+      "time-trip-speed-revs-gea"
+    ]
   }
 }
