@@ -1,0 +1,140 @@
+{
+ "schema": 1,
+ "miniapps": [
+  {
+   "id": "coffee-stop",
+   "name": "Coffee Stop",
+   "author": "moto-hub",
+   "description": "How long you have been riding since the last break, and when to take the next one.",
+   "version": "1.0",
+   "kind": "tool",
+   "tags": [
+    "touring",
+    "break"
+   ],
+   "requires": {
+    "obd": false
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/coffee-stop.zip",
+   "sha256": "f20c544de42799654afaefdb11f166ecd4376d15e378103ff5dd832cda19936b",
+   "bytes": 3708,
+   "preview": "miniapps/previews/coffee-stop.png",
+   "previewSha256": "a51a5b698364e02031ec44cbab1ba387fd74f3f40770deb4001a165c7134a33a"
+  },
+  {
+   "id": "fuel-run",
+   "name": "Fuel Run",
+   "author": "moto-hub",
+   "description": "A maze for the coffee stop: collect every fuel can before the tank runs dry, with tow trucks after you. Locked while the motorcycle moves.",
+   "version": "1.0",
+   "kind": "game",
+   "tags": [
+    "maze"
+   ],
+   "requires": {
+    "obd": false
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/fuel-run.zip",
+   "sha256": "55ccab05e7edf671803e8a3735e7a5f72c61d914711ffde82996b219ede0dad7",
+   "bytes": 5664,
+   "preview": "miniapps/previews/fuel-run.png",
+   "previewSha256": "b4df5fdd01dbfb7bae2669623aeb81f7466d61a15f2c1aaa5d4af3c72425b2b5"
+  },
+  {
+   "id": "lean-max",
+   "name": "Lean Max",
+   "author": "moto-hub",
+   "description": "Lean angle on a dial with a leaning motorcycle, and the deepest lean on each side, for this ride and ever. Hold a finger on it at a stop to start the ride's figures again.",
+   "version": "1.0",
+   "kind": "tool",
+   "tags": [
+    "lean"
+   ],
+   "requires": {
+    "obd": false
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/lean-max.zip",
+   "sha256": "3a9a84e972be07fa170f0b3944f47eac7433e6183d83cffc267d54555d845adc",
+   "bytes": 3354,
+   "preview": "miniapps/previews/lean-max.png",
+   "previewSha256": "32d562b25a4daff027bb031de151cf19e13024fb17d4fd3edf8b6d48c3460c65"
+  },
+  {
+   "id": "pack-it",
+   "name": "Pack It",
+   "author": "moto-hub",
+   "description": "A puzzle for the coffee stop: fit all the luggage in the top case. Locked while the motorcycle moves.",
+   "version": "1.0",
+   "kind": "game",
+   "tags": [
+    "puzzle"
+   ],
+   "requires": {
+    "obd": false
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/pack-it.zip",
+   "sha256": "0d7f6afbb8cc79be126479824d2874282deab6c3c9f6aef640383da469a3f6a2",
+   "bytes": 5560,
+   "preview": "miniapps/previews/pack-it.png",
+   "previewSha256": "a2bdee26906355e03636fa22a7f09f2470e4dda1a45f79852afac1b44fb6557a"
+  },
+  {
+   "id": "sprint",
+   "name": "Sprint",
+   "author": "moto-hub",
+   "description": "Times a run from standing still to 100 km/h (or 60 mph) by GPS, and keeps the best.",
+   "version": "1.0",
+   "kind": "tool",
+   "tags": [
+    "speed",
+    "timer"
+   ],
+   "requires": {
+    "obd": false
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/sprint.zip",
+   "sha256": "ab9fe0c481bb18cc0794bc0846a7bc2352a2917fc9ca6d58649ae2a4dd829831",
+   "bytes": 3205,
+   "preview": "miniapps/previews/sprint.png",
+   "previewSha256": "50bbda839f14ff4a199db528e312c996e3c4a8b9919a7ca9f7e340ade3276fc9"
+  },
+  {
+   "id": "sweet-spot",
+   "name": "Sweet Spot",
+   "author": "moto-hub",
+   "description": "How close this moment is to your motorcycle's best fuel economy, and the speeds where it uses least. It learns your motorcycle as you ride: a dial for now, a strip of every speed ridden coloured by what it costs, and one word when there is something to do. Needs an OBD adapter that reports manifold pressure.",
+   "version": "1.0",
+   "kind": "tool",
+   "tags": [
+    "fuel",
+    "obd"
+   ],
+   "requires": {
+    "obd": true
+   },
+   "network": [],
+   "published": "2026-12-27",
+   "updated": "2026-12-27",
+   "path": "miniapps/files/sweet-spot.zip",
+   "sha256": "30ec4bae0728770ccd3354405f7285bf87ea51a8c01ceba6bbce59626115f850",
+   "bytes": 8941,
+   "preview": "miniapps/previews/sweet-spot.png",
+   "previewSha256": "e2fa38878f308dfe3316f6d392a0f8993092b078d09219bc40cf710fcc3a45e2"
+  }
+ ]
+}

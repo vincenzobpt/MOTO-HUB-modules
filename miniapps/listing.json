@@ -1,0 +1,50 @@
+{
+ "sweet-spot": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "tool",
+  "tags": ["fuel", "obd"],
+  "obd": true,
+  "description": "How close this moment is to your motorcycle's best fuel economy, and the speeds where it uses least. It learns your motorcycle as you ride: a dial for now, a strip of every speed ridden coloured by what it costs, and one word when there is something to do. Needs an OBD adapter that reports manifold pressure."
+ },
+ "lean-max": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "tool",
+  "tags": ["lean"],
+  "obd": false,
+  "description": "Lean angle on a dial with a leaning motorcycle, and the deepest lean on each side, for this ride and ever. Hold a finger on it at a stop to start the ride's figures again."
+ },
+ "sprint": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "tool",
+  "tags": ["speed", "timer"],
+  "obd": false,
+  "description": "Times a run from standing still to 100 km/h (or 60 mph) by GPS, and keeps the best."
+ },
+ "coffee-stop": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "tool",
+  "tags": ["touring", "break"],
+  "obd": false,
+  "description": "How long you have been riding since the last break, and when to take the next one."
+ },
+ "pack-it": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "game",
+  "tags": ["puzzle"],
+  "obd": false,
+  "description": "A puzzle for the coffee stop: fit all the luggage in the top case. Locked while the motorcycle moves."
+ },
+ "fuel-run": {
+  "author": "moto-hub",
+  "version": "1.0",
+  "kind": "game",
+  "tags": ["maze"],
+  "obd": false,
+  "description": "A maze for the coffee stop: collect every fuel can before the tank runs dry, with tow trucks after you. Locked while the motorcycle moves."
+ }
+}
