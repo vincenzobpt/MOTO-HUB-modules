@@ -43,6 +43,10 @@
     "tagline": "Gösterge paneli düzenleyicisi, telefonunuzda.",
     "summary": "Kendi gösterge panellerinizi telefonda tasarlayın, motosiklet ekranında deneyin ve toplulukta yayımlayın."
   },
+  "miniapps": {
+    "tagline": "Motosikletinizin canlı verileriyle ya da istediğiniz her şeyle, kendi yaptığınız widget'lar.",
+    "summary": "Mini uygulama, gösterge panelleriniz için herkesin yapabileceği bir widget'tır: motosikletin canlı verilerini MOTO-HUB'dan okuyan ya da istediğiniz başka her şeyi yapan küçük bir web sayfası. Kendinizinkini yazın, herkese açık katalogdan başkalarını indirin veya dosyadan içe aktarın."
+  },
   "motohub-ai": {
     "tagline": "Telefonunuzda yaşayan bir yapay zeka: bulut yok, hesap yok.",
     "summary": "Doğrudan telefonda çalışan bir dil modeli. Uygulama sesli komutlar, rotalar ve yanıtlar için ona başvurur; yapay zeka hizmeti, hesap veya anahtar gerekmez."

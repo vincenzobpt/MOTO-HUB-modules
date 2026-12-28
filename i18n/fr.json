@@ -43,6 +43,10 @@
     "tagline": "L'éditeur de tableaux de bord, sur votre téléphone.",
     "summary": "Concevez vos propres tableaux de bord sur le téléphone, essayez-les sur l'écran de la moto et publiez-les pour la communauté."
   },
+  "miniapps": {
+    "tagline": "Des widgets que vous créez vous-même, avec les données en direct de votre moto ou tout ce que vous voulez.",
+    "summary": "Une mini-appli est un widget pour vos tableaux de bord que chacun peut créer : une petite page web qui lit les données en direct de la moto depuis MOTO-HUB, ou fait tout ce que vous voulez. Écrivez la vôtre, téléchargez-en d'autres depuis le catalogue public ou importez-les depuis un fichier."
+  },
   "motohub-ai": {
     "tagline": "Une IA qui vit dans votre téléphone : pas de cloud, pas de compte.",
     "summary": "Un modèle de langage qui tourne sur le téléphone lui-même. L'application lui confie commandes vocales, itinéraires et réponses, sans service d'IA, sans compte ni clé."

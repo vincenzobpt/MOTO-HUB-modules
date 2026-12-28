@@ -43,6 +43,10 @@
     "tagline": "O editor de painéis, no seu telemóvel.",
     "summary": "Desenhe os seus próprios painéis no telemóvel, experimente-os no ecrã da mota e publique-os na comunidade."
   },
+  "miniapps": {
+    "tagline": "Widgets que cria sozinho, com os dados em direto da sua mota ou com o que quiser.",
+    "summary": "Uma mini app é um widget para os seus painéis que qualquer pessoa pode criar: uma pequena página web que lê os dados em direto da mota a partir do MOTO-HUB, ou faz qualquer outra coisa que queira. Escreva a sua, descarregue outras do catálogo público ou importe-as de um ficheiro."
+  },
   "motohub-ai": {
     "tagline": "Uma IA que vive no seu telemóvel: sem nuvem, sem conta.",
     "summary": "Um modelo de linguagem que corre no próprio telemóvel. A app pede-lhe comandos de voz, rotas e respostas, sem serviço de IA, conta ou chave."

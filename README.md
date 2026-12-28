@@ -18,6 +18,8 @@ screens and its own name: an app with nothing installed here has nothing to offe
 - **Releases** — one `.mhm` package per module version, attached as a release asset.
 - **`dashboards/`** — the community dashboards: the `.mhd` files, and the index the app's
   Community page reads. See [Community dashboards](#community-dashboards).
+- **`miniapps/`** — mini apps for the Mini apps module: small web pages that run live in a box of a
+  dashboard. See [Mini apps](#mini-apps).
 
 Nothing else. The modules' source lives in their own repositories, under their own licences.
 
@@ -169,6 +171,59 @@ A dashboard carries no code: the worst a bad file can do is draw badly. The app 
 and the files from this repository's raw host (no GitHub API, no token), checks each download
 against the SHA-256 in the index, and then imports it through the same validator as a file picked
 from the phone's storage - where a dashboard came from changes nothing about what it may do.
+
+## Mini apps
+
+Small web pages that run live in a box of a dashboard: a fuel coach, a lean-angle dial, a sprint
+timer, a game for the coffee stop. They need the **Mini apps** module. A mini app reads the
+dashboard's values (speed, lean, engine data) and draws; it cannot change the dashboard. The
+internet hosts a mini app declares are listed in its entry under `network`; the ones here declare none.
+
+<p>
+<img src="miniapps/previews/sweet-spot.png" alt="Sweet Spot: a dial of how close the moment is to the best fuel economy, and the best speeds" width="32%">
+<img src="miniapps/previews/lean-max.png" alt="Lean Max: lean angle on a dial with a leaning motorcycle" width="32%">
+<img src="miniapps/previews/coffee-stop.png" alt="Coffee Stop: riding time since the last break" width="32%">
+</p>
+
+```
+miniapps/
+  files/<id>.zip        the mini apps, one zip each: a folder named <id> with index.html and miniapp.json
+  listing.json          hand-written: author, version, kind, tags, licence, whether OBD is needed, description
+  LICENSE               Apache License 2.0, the licence of the mini apps published here by moto-hub
+  index.json            generated - never edit
+  previews/<id>.png     a picture of it running, 480 x 270
+```
+
+To use one: in the app open **Modules ▸ Mini apps ▸ Download mini apps** and pick it, or download
+its zip to the phone and use **Import a mini app (.zip)**. Then add a **Mini app** card to a
+dashboard in the Dash editor.
+
+The mini apps by moto-hub are under the Apache License 2.0 ([LICENSE](miniapps/LICENSE)): read
+them, change them, start your own from them. Each entry of the index names its licence.
+
+### Adding a mini app
+
+1. Write it and try it on a dash: the Mini apps module's documentation says how, and what a page
+   can and cannot do.
+2. Zip the folder, named after the id (`a-z`, `0-9`, hyphens; 40 characters at most), and put the
+   zip in `miniapps/files/` as `<id>.zip`. Keep the id from one version to the next: dashboards
+   find a mini app by it.
+3. Describe it in `miniapps/listing.json`:
+
+   ```json
+   {
+     "my-gauge": { "author": "yourname", "version": "1.0", "kind": "tool", "tags": ["speed"], "licence": "Apache-2.0", "obd": false,
+                   "description": "What it shows, in a sentence or two." }
+   }
+   ```
+
+   `kind` is `tool` or `game`. A game must lock itself while the motorcycle moves.
+4. Add a picture of it running, 480 x 270, as `miniapps/previews/<id>.png`.
+5. Open a pull request. Every mini app is read before it is merged.
+
+To check locally: `python3 tools/build_miniapp_index.py --check`; without `--check` it rewrites
+`miniapps/index.json`. The name and the internet hosts in the index are read from the zip's own
+`miniapp.json`, never typed by hand.
 
 ## Community
 

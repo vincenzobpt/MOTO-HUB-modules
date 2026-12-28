@@ -4,6 +4,7 @@
   "version": "1.0",
   "kind": "tool",
   "tags": ["fuel", "obd"],
+  "licence": "Apache-2.0",
   "obd": true,
   "description": "How close this moment is to your motorcycle's best fuel economy, and the speeds where it uses least. It learns your motorcycle as you ride: a dial for now, a strip of every speed ridden coloured by what it costs, and one word when there is something to do. Needs an OBD adapter that reports manifold pressure."
  },
@@ -12,6 +13,7 @@
   "version": "1.0",
   "kind": "tool",
   "tags": ["lean"],
+  "licence": "Apache-2.0",
   "obd": false,
   "description": "Lean angle on a dial with a leaning motorcycle, and the deepest lean on each side, for this ride and ever. Hold a finger on it at a stop to start the ride's figures again."
  },
@@ -20,6 +22,7 @@
   "version": "1.0",
   "kind": "tool",
   "tags": ["speed", "timer"],
+  "licence": "Apache-2.0",
   "obd": false,
   "description": "Times a run from standing still to 100 km/h (or 60 mph) by GPS, and keeps the best."
  },
@@ -28,6 +31,7 @@
   "version": "1.0",
   "kind": "tool",
   "tags": ["touring", "break"],
+  "licence": "Apache-2.0",
   "obd": false,
   "description": "How long you have been riding since the last break, and when to take the next one."
  },
@@ -36,6 +40,7 @@
   "version": "1.0",
   "kind": "game",
   "tags": ["puzzle"],
+  "licence": "Apache-2.0",
   "obd": false,
   "description": "A puzzle for the coffee stop: fit all the luggage in the top case. Locked while the motorcycle moves."
  },
@@ -44,6 +49,7 @@
   "version": "1.0",
   "kind": "game",
   "tags": ["maze"],
+  "licence": "Apache-2.0",
   "obd": false,
   "description": "A maze for the coffee stop: collect every fuel can before the tank runs dry, with tow trucks after you. Locked while the motorcycle moves."
  }

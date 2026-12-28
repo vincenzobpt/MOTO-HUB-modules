@@ -121,6 +121,17 @@
     "repository": "MOTO-HUB-modules"
   },
   {
+    "id": "miniapps",
+    "displayName": "Mini apps",
+    "summary": "A mini app is a widget for your dashboards that anyone can make: a small web page that reads the motorcycle's live data from MOTO-HUB, or does anything else you want. Write your own, download others from the public catalogue or import them from a file.",
+    "tagline": "Widgets you build yourself, with your motorcycle's live data or anything else you want.",
+    "image": "modules/miniapps/card.webp",
+    "accent": "#3FD0B0",
+    "contractVersion": 59,
+    "owner": "vincenzobpt",
+    "repository": "MOTO-HUB-modules"
+  },
+  {
     "id": "motohub-ai",
     "displayName": "MotoHub AI",
     "summary": "A language model that runs on the phone itself. The app asks it for voice commands, routes and answers, with no AI service, account or key.",

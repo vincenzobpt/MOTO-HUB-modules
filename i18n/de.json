@@ -43,6 +43,10 @@
     "tagline": "Der Dashboard-Editor auf deinem Telefon.",
     "summary": "Gestalte deine eigenen Dashboards auf dem Telefon, probiere sie auf dem Motorradbildschirm aus und veröffentliche sie für die Community."
   },
+  "miniapps": {
+    "tagline": "Widgets, die du selbst baust, mit den Live-Daten deines Motorrads oder allem, was du willst.",
+    "summary": "Eine Mini-App ist ein Widget für deine Dashboards, das jeder bauen kann: eine kleine Webseite, die die Live-Daten des Motorrads aus MOTO-HUB liest oder alles andere tut, was du willst. Schreib deine eigene, lade weitere aus dem öffentlichen Katalog oder importiere sie aus einer Datei."
+  },
   "motohub-ai": {
     "tagline": "Eine KI, die in deinem Telefon lebt: keine Cloud, kein Konto.",
     "summary": "Ein Sprachmodell, das direkt auf dem Telefon läuft. Die App fragt es nach Sprachbefehlen, Routen und Antworten, ohne KI-Dienst, Konto oder Schlüssel."

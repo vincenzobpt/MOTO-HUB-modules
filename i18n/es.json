@@ -43,6 +43,10 @@
     "tagline": "El editor de paneles, en tu teléfono.",
     "summary": "Diseña tus propios paneles en el teléfono, pruébalos en la pantalla de la moto y publícalos en la comunidad."
   },
+  "miniapps": {
+    "tagline": "Widgets que creas tú mismo, con los datos en directo de tu moto o con lo que quieras.",
+    "summary": "Una mini app es un widget para tus paneles que cualquiera puede crear: una pequeña página web que lee los datos en directo de la moto desde MOTO-HUB o hace cualquier otra cosa que quieras. Escribe la tuya, descarga otras del catálogo público o impórtalas desde un archivo."
+  },
   "motohub-ai": {
     "tagline": "Una IA que vive en tu teléfono: sin nube, sin cuenta.",
     "summary": "Un modelo de lenguaje que funciona en el propio teléfono. La app le pide comandos de voz, rutas y respuestas, sin servicio de IA, cuenta ni clave."

@@ -7,7 +7,7 @@ Usage:
 
 The name and the internet hosts are read from the zip's own miniapp.json, never typed by hand, so
 the index cannot promise what the mini app does not do. The hand-written part is
-miniapps/listing.json: author, version, kind, tags, whether an OBD adapter is needed, description.
+miniapps/listing.json: author, version, kind, tags, licence, whether an OBD adapter is needed, description.
 
 The rules mirror what the Mini apps module accepts at import (its docs/sandbox.md). The module
 still validates whatever it is given: a zip that fails here would only have been refused on the phone.
@@ -94,6 +94,9 @@ def main():
         if missing or listed["kind"] not in KINDS:
             problems.append(f"{app}: listing.json needs author, version, description and a kind of {sorted(KINDS)}")
             continue
+        if not isinstance(listed.get("tags", []), list) or any(not isinstance(t, str) for t in listed.get("tags", [])):
+            problems.append(f"{app}: 'tags' must be a list of words")
+            continue
         digest = sha256(path)
         old = previous.get(app, {})
         entry = {
@@ -104,6 +107,7 @@ def main():
             "version": listed["version"],
             "kind": listed["kind"],
             "tags": listed.get("tags", []),
+            "licence": listed.get("licence", ""),
             "requires": {"obd": bool(listed.get("obd", False))},
             "network": read["network"],
             "published": old.get("published", today),

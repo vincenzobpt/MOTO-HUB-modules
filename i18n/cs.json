@@ -43,6 +43,10 @@
     "tagline": "Editor panelů ve vašem telefonu.",
     "summary": "Navrhujte vlastní panely v telefonu, vyzkoušejte je na obrazovce motorky a zveřejněte je pro komunitu."
   },
+  "miniapps": {
+    "tagline": "Widgety, které si vytvoříte sami, s živými daty z motorky nebo s čímkoli jiným.",
+    "summary": "Miniaplikace je widget pro vaše panely, který může vytvořit kdokoli: malá webová stránka, která čte živá data motorky z MOTO-HUB nebo dělá cokoli jiného. Napište si vlastní, stáhněte si další z veřejného katalogu nebo je importujte ze souboru."
+  },
   "motohub-ai": {
     "tagline": "AI, která žije ve vašem telefonu: žádný cloud, žádný účet.",
     "summary": "Jazykový model, který běží přímo v telefonu. Aplikace se ho ptá na hlasové příkazy, trasy a odpovědi, bez služby AI, účtu či klíče."

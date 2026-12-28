@@ -43,6 +43,10 @@
     "tagline": "De dashboard-editor, op je telefoon.",
     "summary": "Ontwerp je eigen dashboards op de telefoon, probeer ze uit op het scherm van de motor en publiceer ze voor de community."
   },
+  "miniapps": {
+    "tagline": "Widgets die je zelf bouwt, met de live gegevens van je motor of wat je maar wilt.",
+    "summary": "Een mini-app is een widget voor je dashboards die iedereen kan maken: een kleine webpagina die de live gegevens van de motor uit MOTO-HUB leest, of iets heel anders doet. Schrijf je eigen, download andere uit de openbare catalogus of importeer ze uit een bestand."
+  },
   "motohub-ai": {
     "tagline": "Een AI die in je telefoon woont: geen cloud, geen account.",
     "summary": "Een taalmodel dat op de telefoon zelf draait. De app vraagt het om spraakopdrachten, routes en antwoorden, zonder AI-dienst, account of sleutel."

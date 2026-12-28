@@ -43,6 +43,10 @@
     "tagline": "Edytor pulpitów na twoim telefonie.",
     "summary": "Projektuj własne pulpity na telefonie, testuj je na ekranie motocykla i publikuj dla społeczności."
   },
+  "miniapps": {
+    "tagline": "Widżety, które tworzysz samodzielnie, z danymi motocykla na żywo lub czymkolwiek zechcesz.",
+    "summary": "Mini aplikacja to widżet do twoich pulpitów, który może stworzyć każdy: mała strona internetowa, która czyta dane motocykla na żywo z MOTO-HUB albo robi cokolwiek zechcesz. Napisz własną, pobierz inne z publicznego katalogu lub zaimportuj je z pliku."
+  },
   "motohub-ai": {
     "tagline": "AI, która mieszka w twoim telefonie: bez chmury, bez konta.",
     "summary": "Model językowy działający na samym telefonie. Aplikacja prosi go o polecenia głosowe, trasy i odpowiedzi, bez usługi AI, konta ani klucza."

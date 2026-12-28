@@ -43,6 +43,10 @@
     "tagline": "L'editor di cruscotti, sul tuo telefono.",
     "summary": "Disegna i tuoi cruscotti sul telefono, provali sullo schermo della moto e pubblicali nella community."
   },
+  "miniapps": {
+    "tagline": "Widget che crei da solo, con i dati dal vivo della tua moto o con qualsiasi altra cosa.",
+    "summary": "Una mini app è un widget per i tuoi cruscotti che chiunque può creare: una piccola pagina web che legge i dati dal vivo della moto da MOTO-HUB, o fa qualsiasi altra cosa tu voglia. Scrivi la tua, scaricane altre dal catalogo pubblico o importale da un file."
+  },
   "motohub-ai": {
     "tagline": "Un'AI che vive nel tuo telefono: niente cloud, niente account.",
     "summary": "Un modello linguistico che gira direttamente sul telefono. L'app gli chiede comandi vocali, percorsi e risposte, senza servizi di AI, account o chiavi."
